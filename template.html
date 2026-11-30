@@ -9,11 +9,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500&family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:hsl(28 45% 96%);--fg:hsl(213 60% 15%);--card:hsl(26 50% 93%);
-  --primary:hsl(12 68% 45%);--muted:hsl(22 45% 88%);--muted-fg:hsl(213 30% 32%);
-  --border:hsl(18 30% 72%);--accent:hsl(208 55% 38%);
+:root{color-scheme:light dark;
+  --bg:light-dark(hsl(28 45% 96%),hsl(213 45% 9%));--fg:light-dark(hsl(213 60% 15%),hsl(30 35% 90%));
+  --card:light-dark(hsl(26 50% 93%),hsl(213 35% 14%));--field:light-dark(#fffdf9,hsl(213 35% 12%));
+  --primary:light-dark(hsl(12 68% 45%),hsl(14 75% 62%));--muted:light-dark(hsl(22 45% 88%),hsl(213 25% 22%));
+  --muted-fg:light-dark(hsl(213 30% 32%),hsl(30 15% 70%));--border:light-dark(hsl(18 30% 72%),hsl(213 20% 30%));
+  --accent:light-dark(hsl(208 55% 38%),hsl(208 60% 68%));
 }
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:7.5rem}
 body{background:var(--bg);color:var(--fg);font-family:'Manrope',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -24,8 +27,8 @@ a{color:inherit}
 .skip:focus{transform:none}
 
 /* Nav */
-nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
-.nav-in{max-width:72rem;margin:0 auto;padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.nav-in{max-width:72rem;margin:0 auto;padding:.6rem max(1rem,env(safe-area-inset-right,0px)) .6rem max(1rem,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
 .brand{font:700 .9rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.12em;text-decoration:none;margin-right:auto}
 .brand span{color:var(--primary)}
 .tabs{display:flex;border:1px solid var(--fg)}
@@ -33,7 +36,7 @@ nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,
 @media (min-width:760px){.tab{font-size:.78rem;padding:.55rem .9rem;letter-spacing:.12em}}
 .tab+.tab{border-left:1px solid var(--fg)}
 .tab[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
-.search{flex:1 1 100%;display:flex;align-items:center;border:1px solid var(--border);background:#fffdf9}
+.search{flex:1 1 100%;display:flex;align-items:center;border:1px solid var(--border);background:var(--field)}
 .search input{flex:1;border:0;background:transparent;padding:.5rem .8rem;font:500 1rem 'Manrope';color:var(--fg);min-width:0}
 .search input:focus{outline:none}
 .search:focus-within{border-color:var(--fg)}
@@ -51,7 +54,7 @@ nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,
 .pill{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.14em;border:1px solid var(--fg);padding:.45rem .8rem;text-decoration:none;background:transparent}
 a.pill:hover{background:var(--fg);color:var(--bg)}
 
-main{max-width:72rem;margin:0 auto;padding:0 1rem 5rem}
+main{max-width:72rem;margin:0 auto;padding:0 max(1rem,env(safe-area-inset-right,0px)) 5rem max(1rem,env(safe-area-inset-left,0px))}
 
 /* Index */
 .section-head{display:flex;align-items:baseline;gap:1rem;border-bottom:2px solid var(--fg);padding:3rem 0 .7rem;margin-bottom:1.2rem}
