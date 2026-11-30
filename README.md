@@ -13,9 +13,12 @@ Formato de `recetas.txt`:
 === Título
 @ salado | dulce
 fotos: 12,13
+tags: armenia,principal,veg
 # Subtítulo
 - ingrediente
 Texto libre (preparación)
 ```
 
 Criterio de transcripción: se corrigió la ortografía pero se respetaron las cantidades y explicaciones tal como están escritas, sin completar ni estimar lo que falta. Donde el texto es dudoso se marcó con "(sic)".
+
+Etiquetas disponibles (`tags:`): armenia, internacional, navidad, pascua, te, principal, picar, ensaladas, panes, budines, tortas, masitas, postres, veg, sintrigo.

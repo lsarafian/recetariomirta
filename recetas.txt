@@ -3,6 +3,7 @@
 === Manti
 @ salado
 fotos: 1
+tags: armenia,principal
 - 1/2 kg de grano de pecho o rosbif (picado)
 - 2 cebollas medianas
 - Sal
@@ -13,6 +14,7 @@ fotos: 1
 === Coluria salada
 @ salado
 fotos: 2
+tags: armenia,picar,veg
 - 1 taza de manteca
 - 2 tazas de aceite de maíz
 - 1 taza de agua
@@ -26,6 +28,7 @@ fotos: 2
 === Dolma
 @ salado
 fotos: 3
+tags: armenia,principal,sintrigo
 - 1 1/2 kg de grano de pecho
 - 3 cebollas grandes
 - Perejil
@@ -37,6 +40,7 @@ fotos: 3
 === Tiropita
 @ salado
 fotos: 4
+tags: internacional,principal,veg
 - 1 kg de queso feta
 - 2 1/2 tazas de leche
 - 1 1/2 taza de manteca o margarina
@@ -45,6 +49,7 @@ fotos: 4
 === Sensek
 @ salado
 fotos: 5
+tags: principal
 - Harina 1/2 kg
 - Huevo 1
 - Agua
@@ -57,6 +62,7 @@ Ni dura ni blanda.
 === Peceto a la naranja
 @ salado
 fotos: 6
+tags: principal,sintrigo
 - 1 vaso de naranja (jugo)
 - 1 lata de tomate (o natural)
 - 1 vaso de vino blanco
@@ -67,6 +73,7 @@ fotos: 6
 === Suberek (2 tepsi)
 @ salado
 fotos: 7
+tags: armenia,principal
 - 800 g de harina 0000 (1200 g)
 - 6 huevos (10 huevos)
 - Sal: 1 cucharada
@@ -81,6 +88,7 @@ Cada tepsi lleva: 2 crudos abajo / 2 cocidos / queso / 4 cocidos / queso / 2 coc
 === Pizza
 @ salado
 fotos: 8
+tags: panes,veg
 - 1/2 kg de harina
 - 25 g de levadura
 - Aceite, sal, leche y agua tibia
@@ -88,12 +96,14 @@ fotos: 8
 === Pan keto
 @ salado
 fotos: 8
+tags: panes,sintrigo
 En un bol para microondas: 1 huevo, una cucharada de pasta de maní (batir), 1 cucharada de polvo de hornear. Batir un poco más.
 Llevar al microondas 2 minutos. Podés rellenar con jamón y queso.
 
 === Herize
 @ salado
 fotos: 9
+tags: armenia,principal
 - 1/2 kg de trigo
 - 1,800 kg de carne
 - Sal (pimienta, poco)
@@ -101,6 +111,7 @@ fotos: 9
 === Champiñones rellenos
 @ salado
 fotos: 10
+tags: picar,sintrigo,veg
 - 2 cebollas
 - Echalotes (un poco)
 - Salsa de champiñones Maggi
@@ -113,6 +124,7 @@ Rellenar los champiñones y poner en una asadera con la crema, sal y gratinar un
 === Masa para pizza sin gluten (2 pizzas)
 @ salado
 fotos: 11
+tags: panes,sintrigo,veg
 - 180 g harina de arroz blanco
 - 70 g almidón de tapioca
 - 50 g fécula de patata
@@ -125,6 +137,7 @@ fotos: 11
 === Les meyin (para 2 personas)
 @ salado
 fotos: 12
+tags: armenia,principal
 - 1/2 kg de grano de pecho o (tapa de asado) picada
 - 1/2 kg de harina (masa para pizza)
 - 2 cebollas
@@ -138,6 +151,7 @@ fotos: 12
 === Chips
 @ salado
 fotos: 13
+tags: panes,veg
 - 2 pocillos de leche tibia
 - 60 g de levadura
 - 6 yemas
@@ -152,12 +166,14 @@ Horno moderado 15 min.
 === Suberek (tepsi grande)
 @ salado
 fotos: 14
+tags: armenia,principal
 Tepsi grande → bollos de 65 g y 55 g.
 Tepsi chico → bollos 40 g y 30 g.
 
 === Masa de empanadas sin TACC (Marta)
 @ salado
 fotos: 15
+tags: panes,sintrigo,veg
 - 1 cdita. goma xántica
 - 1 cdita. polvo de hornear
 - 2 huevos
@@ -172,6 +188,7 @@ Dejar levar 20 minutos.
 === Pan danés
 @ salado
 fotos: 16
+tags: panes,veg
 - 500 g de harina
 - 1 cdita. de sal
 - 1 cucharada sop. de azúcar
@@ -183,6 +200,7 @@ fotos: 16
 === Falafel
 @ salado
 fotos: 17
+tags: internacional,principal,veg
 - 500 g garbanzo fresco
 - 1 kg cebolla
 - 20 g perejil
@@ -197,6 +215,7 @@ fotos: 17
 === Rollitos de jamón
 @ salado
 fotos: 18
+tags: picar,sintrigo
 - Blanco de apio
 - 10 tajadas de jamón cocido en el n.° (3,5)
 - 1 manzana verde
@@ -213,6 +232,7 @@ fotos: 18
 === Panqueques
 @ salado
 fotos: 19
+tags: principal
 - 2 litros de leche
 - 3 huevos
 Sal, batir y agregar harina a gusto.
@@ -229,6 +249,7 @@ Agregar leche y revolver a fuego lento.
 === Kefte
 @ salado
 fotos: 20
+tags: armenia,principal
 - 1 kg de grano de pecho
 - 1/4 kg de grasa
 - Nalga 1 kg en un pedazo
@@ -241,6 +262,7 @@ fotos: 20
 === Pan de amapola
 @ salado
 fotos: 21
+tags: panes,veg
 - 1/2 kg de harina
 - 25 g de levadura
 - 1 taza de leche
@@ -251,6 +273,7 @@ fotos: 21
 === Pan casero
 @ salado
 fotos: 21
+tags: panes,veg
 - 1 kg de harina
 - 50 g de levadura
 - 2 cditas. de azúcar
@@ -260,6 +283,7 @@ Amasar con leche.
 === Pan de Cremona hojaldrado
 @ salado
 fotos: 22,23
+tags: panes
 Para 2 panes.
 # Para la masa
 - 15 g de levadura
@@ -285,6 +309,7 @@ Luego pincelar con agua.
 === Medialunas de hojaldre (María Rosa)
 @ dulce
 fotos: 24
+tags: te,panes,veg
 - 1 kg de harina
 - 100 g de levadura
 - 400 g de leche
@@ -297,6 +322,7 @@ fotos: 24
 === Scons de queso
 @ salado
 fotos: 25
+tags: te,picar,veg
 - 250 g de harina 0000
 - 1 cdita. de polvo de hornear
 - 1 pizca de sal
@@ -308,6 +334,7 @@ fotos: 25
 === Medialunas (Clarín)
 @ dulce
 fotos: 26
+tags: te,panes,veg
 - 50 g de levadura
 - 1/2 taza de agua tibia
 - 1/2 taza y 1 cucharadita de azúcar
@@ -320,6 +347,7 @@ Poner la levadura, la cucharadita de azúcar y de harina con el agua tibia y bat
 === Coluria de levadura
 @ dulce
 fotos: 27
+tags: armenia,panes,veg
 - 3 huevos
 - 1 manteca
 - 1 taza de azúcar
@@ -332,6 +360,7 @@ fotos: 27
 === Palitos salados
 @ salado
 fotos: 28
+tags: picar,veg
 - 200 g de manteca
 - 4 tazas de harina
 - Leche cantidad necesaria 1 1/2
@@ -339,6 +368,7 @@ fotos: 28
 === Cazuela (para 10 personas)
 @ salado
 fotos: 29
+tags: principal,sintrigo
 - 2 kg de mejillones
 - 2 kg de calamares
 - 1/4 kg de langostinos enteros
@@ -355,6 +385,7 @@ El arroz colocarlo cuando lleguen los comensales.
 === Tarta de cebollas
 @ salado
 fotos: 30
+tags: principal,veg
 # Masa
 - 120 g de manteca
 - 2 tazas de harina
@@ -370,6 +401,7 @@ fotos: 30
 === Vostania
 @ salado
 fotos: 31
+tags: armenia,principal,veg
 # Ingredientes
 - Lentejas 1 taza
 - 1 taza de trigo (grueso)
@@ -383,6 +415,7 @@ Condimentar con la sal, pimienta. Al servir con el cucharón se le agrega la men
 === Té para limpiar el hígado, reduce el azúcar, colesterol
 @ salado
 fotos: 32
+tags: sintrigo,veg
 - 2 manzanas (cáscaras)
 - 1/2 cucharada de canela
 - 7 clavos de olor
@@ -393,6 +426,7 @@ Hervir 8 minutos y dejar descansar.
 === Kefté de lentejas partidas
 @ salado
 fotos: 33,34
+tags: armenia,principal
 - 1 taza de lentejas partidas
 - 1 taza de trigo doble fino (extra fino)
 - 100 g de manteca
@@ -411,6 +445,7 @@ Acomodarlos en una fuente y servir preferentemente tibio.
 === Tartaletas saladas
 @ salado
 fotos: 35
+tags: picar,veg
 Procesar:
 - 1 taza de harina con sal
 - 2 cucharadas de queso rallado
@@ -421,6 +456,7 @@ Hornear 7 min.
 === Masitas saladas
 @ salado
 fotos: 36
+tags: picar,veg
 - 400 g de manteca
 - 2 huevos
 - 1 vaso de agua
@@ -432,6 +468,7 @@ Poner los 2 huevos y amasar. Dejar descansar.
 === Chutney de duraznos
 @ salado
 fotos: 37
+tags: ensaladas,sintrigo,veg
 - 1 cebolla
 - 3 duraznos
 - 1 taza vinagre de alcohol
@@ -444,6 +481,7 @@ Cocinar 40 minutos.
 === Torta de merengue turrón
 @ dulce
 fotos: 38
+tags: navidad,tortas,veg
 Merengue italiano (seco) con crema y fruta.
 - 5 claras
 - 150 g azúcar
@@ -464,6 +502,7 @@ Merengue italiano, se le agrega fruta seca y luego la crema semi batida.
 === Chutney de tomate
 @ salado
 fotos: 39
+tags: ensaladas,sintrigo,veg
 - Tomates 5 unidades
 - Cebolla 1
 - Vinagre de vino 4 cc.
@@ -478,6 +517,7 @@ Picar la cebolla muy finita, rehogar con el aceite. Cuando está cocido agregar 
 === Kete (tía Zevart)
 @ salado
 fotos: 40
+tags: armenia,pascua,panes,veg
 - 3 huevos
 - 1 kg de harina (0000)
 - 50 g de levadura
@@ -494,6 +534,7 @@ Salen 7 kete, de los cuales a la mitad se agrega horiz.
 === Galletitas de queso
 @ salado
 fotos: 41
+tags: picar,veg
 - Harina 0000 150 g
 - Manteca 150 g
 - Huevo 3
@@ -507,6 +548,7 @@ Horno caliente 10 minutos.
 === Pasta de jamón
 @ salado
 fotos: 42
+tags: ensaladas,sintrigo
 - 200 g de jamón → multiprocesadora
 - 200 g de queso crema
 - 100 g de yogur (o 80 g)
@@ -516,6 +558,7 @@ Procesar jamón y queso y luego agregar el yogur.
 === Scons queso
 @ salado
 fotos: 43,155
+tags: te,picar,veg
 - 300 g de harina leudante
 - 300 g de crema de leche
 - 100/120 g queso rallado
@@ -528,6 +571,7 @@ Cubrir con crema y queso rallado.
 === Panellets de Cataluña
 @ dulce
 fotos: 43,155
+tags: internacional,navidad,masitas,sintrigo,veg
 - 250 g harina de almendras
 - 175 g de azúcar blanco
 - 70 ml de agua
@@ -537,6 +581,7 @@ fotos: 43,155
 === Bak kefte
 @ salado
 fotos: 44,45
+tags: armenia,principal
 # Ingredientes
 - 1/2 kg de trigo (extra fino)
 - 300 g de garbanzos
@@ -556,6 +601,7 @@ Cada 1/2 kg de fruta 200 g de azúcar y líquido a gusto.
 === Ches bereg (sopa de masa)
 @ salado
 fotos: 46
+tags: armenia,principal
 # Masa
 - 1/2 kg de harina
 - 2 huevos
@@ -566,6 +612,7 @@ fotos: 46
 === Sarma frío de acelga
 @ salado
 fotos: 46
+tags: armenia,principal,sintrigo,veg
 - 1/2 kg de cebolla
 - 1 morrón rojo grande
 - 2 tazas de arroz
@@ -575,6 +622,7 @@ fotos: 46
 === Entraña trenzada
 @ salado
 fotos: 47
+tags: principal,sintrigo
 Entraña grande (novillo) pelada.
 Cortar la entraña dejando una parte unida, como una trenza en tres.
 Entreverar panceta ahumada.
@@ -583,6 +631,7 @@ Cocinar en parrilla o en…
 === Sushi
 @ salado
 fotos: 48
+tags: internacional,principal,sintrigo
 - Arroz doble Carolina 1/2 kg
 - Agua la misma cantidad
 - 75 cm³ de vinagre de arroz
@@ -592,6 +641,7 @@ fotos: 48
 === Ensaladas: tomate y ananá
 @ salado
 fotos: 49
+tags: ensaladas,sintrigo,veg
 # Aderezo
 - Sal, pimienta, jugo de limón
 - 1 cucharada de mostaza
@@ -605,6 +655,7 @@ Un corazón de apio.
 === Ensalada de espárragos
 @ salado
 fotos: 50
+tags: ensaladas,sintrigo,veg
 - Lechuga morada como base
 - Espárragos blanqueados
 - Muzzarella de búfala
@@ -614,6 +665,7 @@ fotos: 50
 === Aderezo para langostino
 @ salado
 fotos: 51
+tags: ensaladas
 - Salsa de soja
 - Jugo de limón
 - Ajo picado
@@ -626,6 +678,7 @@ Decorar con los langostinos.
 === Ensalada de brócoli
 @ salado
 fotos: 52
+tags: ensaladas,sintrigo
 Panceta sartén, agregar azúcar y aceto.
 # Vinagreta
 - 1 cdita. queso blanco
@@ -636,6 +689,7 @@ Acomodar brócolis en una fuente, blanqueados. Nueces, vinagreta.
 === Tarta de champiñón
 @ salado
 fotos: 53
+tags: principal,veg
 # Masa
 - 200 g manteca fría
 - 380 g de harina 0000
@@ -654,6 +708,7 @@ Cocinar todo en crudo.
 === Gurabié
 @ dulce
 fotos: 54
+tags: armenia,te,masitas,veg
 - 1 1/2 pan de manteca o margarina
 - 100 g de azúcar impalpable
 - Anís una copita
@@ -663,6 +718,7 @@ Batir estos ingredientes hasta que se forme una crema. Luego agregar de a poco 1
 === Gurabié de Diana
 @ dulce
 fotos: 54
+tags: armenia,te,masitas,veg
 - 200 g de manteca
 - 1 cucharada de azúcar
 - 1 cucharada de azúcar impalpable
@@ -673,6 +729,7 @@ fotos: 54
 === Coluria
 @ dulce
 fotos: 55
+tags: armenia,te,masitas,veg
 - 1 pan de manteca
 - 1/2 vaso de azúcar
 - 3/4 vaso de leche
@@ -684,6 +741,7 @@ fotos: 55
 === Garrapiñada
 @ dulce
 fotos: 55
+tags: navidad,postres,sintrigo,veg
 - 1 vaso de almendras
 - 1/2 de azúcar
 - 1/4 de agua
@@ -691,6 +749,7 @@ fotos: 55
 === Budín Adriana con manzanas
 @ dulce
 fotos: 56
+tags: budines,veg
 - 2 huevos
 - 2 tazas de harina leudante
 - 1 1/4 taza de azúcar
@@ -703,6 +762,7 @@ Mezclar todo menos la manzana. Intercalar en la budinera: masa, manzanas, masa.
 === Masa para el café
 @ dulce
 fotos: 57
+tags: tortas,veg
 - 4 yemas con 100 g azúcar
 - 1 barra de chocolate picado
 - 150 g nueces picadas
@@ -714,6 +774,7 @@ Hornear en horno medio 30 minutos.
 === Flan (Diana)
 @ dulce
 fotos: 58
+tags: postres,sintrigo,veg
 - 5 o 6 huevos
 - 6 cucharadas de azúcar
 - 3 tazas de leche
@@ -724,6 +785,7 @@ fotos: 58
 === Flan de coco
 @ dulce
 fotos: 59
+tags: postres,sintrigo,veg
 - 3 latas de leche condensada
 - 3 latas de leche común
 - 8 o 10 cucharadas de coco rallado
@@ -733,6 +795,7 @@ Batir las yemas, agregar las leches, luego las claras a nieve y el coco rallado.
 === Budín de amapola y limón
 @ dulce
 fotos: 60
+tags: budines,veg
 - 4 huevos (medianos)
 - 180 g de harina
 - 125 g de azúcar
@@ -748,6 +811,7 @@ Los huevos con el azúcar (batir). Añadir con colador la harina con el polvo de
 === Budín marmolado
 @ dulce
 fotos: 61
+tags: budines,veg
 - 100 g de manteca
 - 1 1/4 taza de azúcar (250 g)
 - 3 huevos
@@ -762,6 +826,7 @@ Horno moderado (1 hora).
 === Tarta tenerina chocolate (tipo brownie)
 @ dulce
 fotos: 62,63
+tags: tortas,veg
 Tartera de 22 cm. Horno precalentado 175°.
 - 100 g de manteca
 - 200 g chocolate
@@ -775,6 +840,7 @@ Hornear hasta que cuando introducís el palillo salga un grumo.
 === Masitas de jengibre
 @ dulce
 fotos: 64
+tags: te,masitas,veg
 - 60 g de manteca
 - 60 g de azúcar mascabo o rubia
 - 28,5 g de huevos
@@ -794,6 +860,7 @@ fotos: 64
 === Masa para empanadas
 @ salado
 fotos: 65
+tags: panes,veg
 - 500 g harina
 - 80 g manteca
 - 200 cm³ agua
@@ -802,6 +869,7 @@ fotos: 65
 === Galletitas
 @ dulce
 fotos: 66
+tags: te,masitas,veg
 - 150 de manteca/crema
 - 120 de azúcar común
 - Esencia de vainilla y ralladura de naranja o limón
@@ -815,6 +883,7 @@ Horno moderado.
 === Masas armenias
 @ dulce
 fotos: 67
+tags: armenia,masitas,veg
 - 400 g de manteca
 - 200 ml de agua caliente
 - 1 cdita. de bicarbonato
@@ -825,6 +894,7 @@ Almíbar con canela, clavo.
 === Budín de amapolas (Ariel)
 @ dulce
 fotos: 68
+tags: budines,veg
 - Manteca 200 g
 - Azúcar 200 g
 - Ralladura de limón 1 u. o naranja
@@ -843,6 +913,7 @@ fotos: 68
 === Brownies Silvi
 @ dulce
 fotos: 69
+tags: te,masitas,veg
 - 200 g de manteca
 - 190 g de chocolate
 - 4 huevos
@@ -855,6 +926,7 @@ Horno 13 minutos.
 === Brownies
 @ dulce
 fotos: 70
+tags: te,masitas,veg
 - 3 huevos
 - 180 g de azúcar
 (Batir a punto cinta.)
@@ -867,6 +939,7 @@ Horno moderado a caliente 15 min.
 === Brownies Melisa
 @ dulce
 fotos: 70
+tags: te,masitas,veg
 - 5 huevos
 - 400 de azúcar
 (Batir.)
@@ -878,6 +951,7 @@ Horno muy caliente.
 === Flan de frutas
 @ dulce
 fotos: 71
+tags: postres,sintrigo,veg
 - Kiwis, frutillas, manzanas y bananas
 - 3 tazas 1/2 de jugo de naranja
 - 1/2 taza de azúcar
@@ -888,6 +962,7 @@ A heladera.
 === Budín de fruta seca
 @ dulce
 fotos: 72
+tags: navidad,budines,veg
 - 3 huevos
 - 180 g de azúcar
 - 250 g de nueces
@@ -900,6 +975,7 @@ Enmantecar y azucarar el molde, y antes de terminar la cocción rociar con jugo 
 === Sin título (masa arenada con relleno de limón)
 @ dulce
 fotos: 73
+tags: tortas,veg
 - Manteca 180 g
 - Harina 0000 280 g
 - Azúcar imp. 150 g
@@ -918,6 +994,7 @@ Para el relleno batir los huevos con la harina, la ralladura y la sal, y al fina
 === Tarta de almendras, cajú y nueces
 @ dulce
 fotos: 74
+tags: tortas,veg
 # Masa
 - 300 g de harina
 - 200 g de manteca
@@ -932,6 +1009,7 @@ fotos: 74
 === Tartaletas saladas
 @ salado
 fotos: 74
+tags: picar,veg
 - 200 de harina
 - 100 de manteca
 - Queso rallado
@@ -940,6 +1018,7 @@ fotos: 74
 === Budín de limón (Starbucks)
 @ dulce
 fotos: 75
+tags: budines,veg
 - 200 g harina
 - 8 g de polvo p. hornear y pizca de sal
 - 200 g de azúcar
@@ -956,6 +1035,7 @@ Horno a 180° 45 m.
 === Torta de coco Tibú
 @ dulce
 fotos: 76
+tags: tortas,veg
 - 200 g de manteca
 - 200 g de azúcar
 - 4 huevos
@@ -971,6 +1051,7 @@ Hornear 40 min con horno moderado.
 === Masitas
 @ dulce
 fotos: 77
+tags: te,masitas,sintrigo,veg
 - 400 g de leche condensada
 - 250 g de coco
 - 1 cda. de manteca
@@ -980,6 +1061,7 @@ Poner en heladera. Hacer bolitas y espolvorear con coco.
 === Bocaditos de nuez
 @ dulce
 fotos: 77
+tags: te,masitas,veg
 - 250 g de bizcochuelo
 - 250 g de dulce de leche
 - 50 g de nueces
@@ -988,6 +1070,7 @@ fotos: 77
 === Finikia
 @ dulce
 fotos: 78
+tags: armenia,masitas,veg
 - 1/2 taza de azúcar (1)
 - 1/2 taza de jugo de naranja (1)
 - 1 taza de aceite (2)
@@ -1006,6 +1089,7 @@ fotos: 78
 === Lengüitas
 @ dulce
 fotos: 79
+tags: te,masitas,veg
 - Manteca 60 g ambiente
 - 30 g de azúcar
 - Esencia de vainilla
@@ -1018,6 +1102,7 @@ Horno 170° 8 o 10 min.
 === Pan dulce
 @ dulce
 fotos: 80,81
+tags: navidad,panes,veg
 - 80 g de levadura con leche
 - 100 g de harina
 Dejar reposar.
@@ -1037,6 +1122,7 @@ Poner en el pirotín un poco más de la mitad y hornear durante 50 min (si son d
 === Torta Mary
 @ dulce
 fotos: 82
+tags: tortas,veg
 - 2 1/2 tazas de harina leudante
 - 2 1/2 tazas de azúcar
 - 120 g de manteca blanda
@@ -1050,6 +1136,7 @@ Horno moderado 15 m.
 === Budín Armenig
 @ dulce
 fotos: 83
+tags: armenia,budines,veg
 - 6 yemas, 6 claras
 - 1 taza de azúcar + 6 cucharadas
 - 6 cucharas de harina
@@ -1069,6 +1156,7 @@ Batir las claras a punto nieve y agregar de a poco 1 taza de azúcar. Seguir bat
 === Coluria de levadura
 @ dulce
 fotos: 84
+tags: armenia,panes,veg
 - 3 huevos
 - 1 manteca
 - 1 taza de azúcar
@@ -1081,6 +1169,7 @@ fotos: 84
 === Medialunas
 @ dulce
 fotos: 85
+tags: te,panes,veg
 - 300 manteca
 - 250 harina
 ---
@@ -1099,6 +1188,7 @@ Levar 5 horas.
 === Medialunas hojaldre (María Rosa)
 @ dulce
 fotos: 86
+tags: te,panes,veg
 - 1 kg de harina
 - 100 g de levadura
 - 125 g de azúcar
@@ -1110,12 +1200,14 @@ fotos: 86
 === Merengue seco al horno
 @ dulce
 fotos: 87
+tags: postres,sintrigo,veg
 6 claras con 200 g de azúcar, luego 200 de azúcar imp. con (una) cucharada de maicena.
 Se le puede agregar cacao.
 
 === Peras al vino
 @ dulce
 fotos: 88
+tags: navidad,postres,sintrigo,veg
 1 litro de vino tinto.
 La cantidad de tazas que salgan, la misma cantidad de azúcar.
 Si no cubre agregar agua.
@@ -1124,6 +1216,7 @@ Fuego al mínimo hasta que estén tiernas.
 === Sin título (flautas de almendras)
 @ dulce
 fotos: 89
+tags: te,masitas,veg
 - Almendras 200 g
 - Agua 50 g
 - Azúcar 250 g
@@ -1140,6 +1233,7 @@ Hacer la mitad de la receta porque sale bastante.
 === Flan de frutas
 @ dulce
 fotos: 90
+tags: postres,sintrigo,veg
 - 3 manzanas
 - 3 bananas
 - 6 naranjas de jugo
@@ -1151,6 +1245,7 @@ Cocinar 15 minutos.
 === Torta húmeda de chocolate
 @ dulce
 fotos: 91
+tags: tortas,veg
 Molde 24 cm.
 - 250 g de chocolate negro
 - 120 g de manteca
@@ -1167,6 +1262,7 @@ Forrar y enmantecar. Agregar la preparación.
 === Merengue francés
 @ dulce
 fotos: 92
+tags: postres,sintrigo,veg
 Para una torta mediana.
 - 5 claras
 - 350 g de azúcar imp.
@@ -1177,6 +1273,7 @@ Se puede meter al horno para dorar.
 === Scons de arándanos
 @ dulce
 fotos: 93
+tags: te,panes,veg
 - Ralladura de 1 limón, mezclar con 6 cucharadas de azúcar
 - 2 tazas de harina
 - 2 polvo de hornear
@@ -1190,6 +1287,7 @@ Pincelar con crema y azúcar.
 === Budín de ciruelas
 @ dulce
 fotos: 94,95
+tags: budines,veg
 - 1 taza de ciruelas secas
 - 1 taza de azúcar
 - 1/2 cucharadita de canela
@@ -1213,6 +1311,7 @@ Retirar, desmoldar y enfriar.
 === Budín o torta de coco (Sardarabad)
 @ dulce
 fotos: 96,97
+tags: armenia,budines,veg
 - 6 yemas
 - 6 claras
 - 1 taza de azúcar + 6 cucharadas
@@ -1231,6 +1330,7 @@ Horno 25 a 30 minutos.
 === Bolsagan cheureg
 @ dulce
 fotos: 98,99
+tags: armenia,pascua,panes,veg
 - 5 huevos
 - 1 manteca o margarina
 - 1 taza 1/2 de azúcar
@@ -1247,6 +1347,7 @@ Trenzar y dejar leudar y luego poner el huevo y el sésamo.
 === Masa de hojaldre
 @ dulce
 fotos: 100
+tags: panes,veg
 - 500 g de harina. Sacar 1/4 para amasar la manteca.
 - 450 g de manteca (amasar con la manteca)
 - 1 taza de agua con 1 cucharadita de limón
@@ -1258,6 +1359,7 @@ Con 500 g de harina salen 50 fosforitos.
 === Garrapiñada
 @ dulce
 fotos: 101
+tags: navidad,postres,sintrigo,veg
 - 1 vaso de almendras
 - 1/2 de azúcar
 - 1/4 de agua
@@ -1265,6 +1367,7 @@ fotos: 101
 === Masa bomba (para 35 bombas medianas)
 @ dulce
 fotos: 102,103
+tags: panes
 Colocar en una cacerola 1/4 litro de agua, agregar 80 g de manteca cortada en trozos y una pizca de sal.
 Llevar a fuego fuerte que rompa el hervor y la manteca esté fundida.
 Añadir 150 g de harina de golpe y revolver rápido con cuchara de madera.
@@ -1279,6 +1382,7 @@ Preparar 1/2 litro de salsa blanca y antes de retirar del fuego agregarle 150 g 
 === Budín de fruta seca confitada (2 budines finos)
 @ dulce
 fotos: 104
+tags: navidad,budines,veg
 - 250 g de harina
 - 125 g de azúcar
 - 2 huevos
@@ -1293,6 +1397,7 @@ Unir todos los ingredientes. Mezclar, poner en budinera y cocinar en horno preca
 === Bizcochuelo de chocolate (con crema)
 @ dulce
 fotos: 105
+tags: tortas,veg
 - 1 pote de crema
 - 2 potes de azúcar
 - 4 huevos
@@ -1304,6 +1409,7 @@ Agregar:
 === Scons
 @ dulce
 fotos: 106
+tags: te,panes,veg
 - 500 g de harina
 - 4 cditas. de polvo de hornear
 - 200 g de manteca
@@ -1316,6 +1422,7 @@ Mezclar todo y estirar la masa de 2 cm y cortar con cortante. Poner en placa enm
 === Torta de limón (mamá de Adri Derderian)
 @ dulce
 fotos: 107
+tags: tortas,veg
 50 x 35 asadera chata. Horno bajo.
 - 300 g azúcar
 - 240 g manteca
@@ -1335,6 +1442,7 @@ La cobertura se pone después de cocido.
 === Masitas de coco
 @ dulce
 fotos: 108,109
+tags: te,masitas,veg
 # Masa
 - 100 g de manteca
 - 200 g de harina
@@ -1362,6 +1470,7 @@ Cortar en rectángulos y espolvorear con azúcar imp.
 === Torta mousse de chocolate (muy rica)
 @ dulce
 fotos: 110,111
+tags: tortas,veg
 Una receta básica de brownies agregándole 1/4 taza de cacao semiamargo y un chorrito de vainilla.
 # Mousse de chocolate
 - 200 g de manteca (150)
@@ -1376,6 +1485,7 @@ Por último añadir la crema batida espesa.
 === Crema pastelera o pâtisserie
 @ dulce
 fotos: 112
+tags: postres,veg
 - 500 cc de leche
 - 1 chaucha de vainilla
 - 4 yemas
@@ -1388,6 +1498,7 @@ Para que no quede una capa en la superficie, espolvorear con azúcar imp. o mant
 === Crema de manteca
 @ dulce
 fotos: 113
+tags: postres,sintrigo,veg
 (1 2 3)
 - 1 parte de claras
 - 2 partes de azúcar
@@ -1397,6 +1508,7 @@ Batir mucho.
 === Torta bombón de chocolate
 @ dulce
 fotos: 114
+tags: tortas,sintrigo,veg
 Tortera de 30 cm.
 # Masa
 - 7 huevos
@@ -1417,6 +1529,7 @@ Una vez fría cubrir con la crema y el dulce de leche y luego cubrir con el choc
 === Torta de higos
 @ dulce
 fotos: 115,116
+tags: tortas,veg
 - 6 claras
 - 280 de azúcar imp.
 - 280 de nueces picadas
@@ -1436,6 +1549,7 @@ Batir las yemas con el azúcar imp. Batir bien a punto blanco la manteca y luego
 === Pastel de manzana
 @ dulce
 fotos: 117
+tags: tortas,veg
 # Masa
 - 240 g de harina
 - 2 cditas. de polvo de hornear
@@ -1455,6 +1569,7 @@ fotos: 117
 === Torta o pastel de chocolate
 @ dulce
 fotos: 118,119
+tags: tortas,veg
 - 250 g de manteca
 - 250 g de chocolate negro
 - 2 cucharadas de café soluble
@@ -1482,6 +1597,7 @@ Decorar.
 === Shamaly
 @ dulce
 fotos: 120
+tags: armenia,tortas,veg
 - 3 yogur natural
 - 1 kilo de azúcar
 - 1 1/2 paquete de sémola (Manera)
@@ -1495,6 +1611,7 @@ Almíbar con clavo de olor.
 === Tarta de manzana (Rosalba)
 @ dulce
 fotos: 121
+tags: tortas,veg
 - 230 g de manteca
 - 330 g de harina
 - 1 pizca de sal
@@ -1513,6 +1630,7 @@ Pintar con mermelada de damasco y decorar con glasé.
 === Budín de limón o naranja
 @ dulce
 fotos: 122
+tags: budines,veg
 - 400 g de harina
 - 100 g de fécula de maíz
 - 4 cucharaditas de polvo de hornear
@@ -1533,6 +1651,7 @@ Es muy rico con almíbar de naranja.
 === Cheesecake
 @ dulce
 fotos: 123,124
+tags: tortas
 # Masa
 - 100 g azúcar imp.
 - 100 g harina
@@ -1562,6 +1681,7 @@ Cubrir con el lemon curd y decorar.
 === Budín de manzana
 @ dulce
 fotos: 125
+tags: budines,veg
 - 3 huevos
 - 12 cucharadas de azúcar
 - 14 cucharadas de harina
@@ -1575,6 +1695,7 @@ fotos: 125
 === Mantecados con pasas
 @ dulce
 fotos: 126
+tags: te,masitas,veg
 - 200 g de manteca blanda
 - 250 g de azúcar común
 - 4 yemas
@@ -1592,6 +1713,7 @@ fotos: 126
 === Tartaletas de coco
 @ dulce
 fotos: 127
+tags: tortas,veg
 # Masa de tarta dulce
 - 300 g de harina
 - 200 g de manteca
@@ -1610,6 +1732,7 @@ Mezclar todo y colocar en tartaletas. Ya frías untar con mermelada reducida.
 === Mousse de limón (para lemon pie)
 @ dulce
 fotos: 128
+tags: postres,sintrigo,veg
 - 3 huevos
 - 3 yemas
 - 8 cucharadas de azúcar
@@ -1624,6 +1747,7 @@ fotos: 128
 === Triángulos de café con nueces
 @ dulce
 fotos: 129
+tags: te,masitas,veg
 # Base
 - 250 g harina común
 - 60 g azúcar imp.
@@ -1642,6 +1766,7 @@ fotos: 129
 === Torta de naranja
 @ dulce
 fotos: 130
+tags: tortas,veg
 - 10 cucharadas de azúcar
 - 3 huevos
 - 10 cucharadas de aceite
@@ -1658,6 +1783,7 @@ Batir.
 === Cheesecake frío
 @ dulce
 fotos: 131
+tags: tortas,veg
 # Base
 - 250 g de galletitas
 - 90 g de manteca
@@ -1670,6 +1796,7 @@ fotos: 131
 === Cuadraditos de coco y dulce de leche
 @ dulce
 fotos: 132
+tags: te,masitas,veg
 # Masa
 - 300 g de harina
 - 100 g de azúcar
@@ -1685,6 +1812,7 @@ fotos: 132
 === Galatabúreko (Anyel)
 @ dulce
 fotos: 133
+tags: internacional,tortas,veg
 1 kg de masa filo para molde de 40 cm. 300 g de manteca.
 # Relleno
 Calentar 1 l de leche. 6 huevos, 1 taza de azúcar, 1 taza de sémola Manera o Morixe.
@@ -1694,6 +1822,7 @@ Poner en fuego mínimo revolviendo constantemente hasta que espese. 1/2 hora de 
 === Halvá
 @ dulce
 fotos: 134
+tags: armenia,postres,veg
 - 250 g sémola Manera
 - 175 g manteca
 (Tostar.)
@@ -1707,6 +1836,7 @@ fotos: 134
 === Marmolado (María Rosa) – un budín grande
 @ dulce
 fotos: 135
+tags: budines,veg
 # Vainilla
 - 1 crema chica
 - 2 potes de crema de harina leudante
@@ -1724,6 +1854,7 @@ fotos: 135
 === Masitas Diana
 @ dulce
 fotos: 136
+tags: te,masitas,veg
 - 120 g manteca
 - 240 g harina
 - 1/2 taza nueces
@@ -1735,6 +1866,7 @@ fotos: 136
 === Mousse de chocolate blanco
 @ dulce
 fotos: 137
+tags: postres,sintrigo
 - 250 g chocolate con 100 g manteca
 - 4 yemas con 150 g de azúcar, batir
 - Crema 250 g
@@ -1745,6 +1877,7 @@ fotos: 137
 === Brownies light
 @ dulce
 fotos: 138
+tags: te,masitas
 - 50 g manteca light
 - Yogur descremado de vainilla
 - 100 g de azúcar morena
@@ -1764,6 +1897,7 @@ Incorporar todo a la preparación. Molde con rocío vegetal o papel.
 === Kete (tía Ana) – 60 unidades
 @ dulce
 fotos: 139
+tags: armenia,pascua,panes,veg
 - 1 kg harina
 - 150 g azúcar
 - 150 g manteca + 50 más
@@ -1780,6 +1914,7 @@ fotos: 139
 === Lejma
 @ dulce
 fotos: 140
+tags: armenia,panes,veg
 - 1/2 kg de harina
 - 25 g de levadura
 - 3/4 kg de azúcar
@@ -1790,6 +1925,7 @@ fotos: 140
 === Biscotti
 @ dulce
 fotos: 140
+tags: te,masitas,veg
 - 300 g de harina leudante o (4.000) y 3 cditas. polvo de hornear
 - 140 g de almendras
 - 50 g de manteca
@@ -1801,6 +1937,7 @@ Precalentar 180 °C.
 === Torta de miel
 @ dulce
 fotos: 141
+tags: tortas,veg
 - 100 g manteca
 - 100 g azúcar
 - 2 huevos
@@ -1818,6 +1955,7 @@ En una cacerola colocar (lo de la segunda columna) y en caliente colocar sobre l
 === Budín de dátiles
 @ dulce
 fotos: 142
+tags: budines,veg
 - 600 g de dátiles
 - 750 g de agua
 (Hervir.)
@@ -1838,6 +1976,7 @@ Caramelo, jugo de naranja y crema.
 === Torta de manzanas Choli Berretaga (muy rico)
 @ dulce
 fotos: 143
+tags: tortas,veg
 - 200 g manteca
 - 250 g azúcar
 (Batir.)
@@ -1854,6 +1993,7 @@ Hornear 50 minutos, horno moderado.
 === Torta de chocolate raro
 @ dulce
 fotos: 144
+tags: tortas,veg
 - Leche 2 tazas
 - 120 g de manteca derretida
 - 400 g de harina
@@ -1870,6 +2010,7 @@ Luego volcar agua hirviendo sobre la preparación anterior y todo al horno.
 === Budín de amapola (una budinera larga)
 @ dulce
 fotos: 145
+tags: budines,veg
 - Manteca 100 g
 - Azúcar 70 g
 (Batir a blanco.)
@@ -1886,6 +2027,7 @@ Horno moderado.
 === Budín de mandarina
 @ dulce
 fotos: 146
+tags: budines,veg
 - 2 mandarinas enteras sin semillas
 - 1 1/2 taza azúcar
 - 2 harina leudante
@@ -1895,6 +2037,7 @@ fotos: 146
 === Budín de zanahoria
 @ dulce
 fotos: 146
+tags: budines,veg
 - 4 huevos
 - 3/4 taza de aceite
 - 300 g azúcar
@@ -1909,6 +2052,7 @@ Horno 180° 20 a 25'.
 === Budincito de duraznos (Lusiné)
 @ dulce
 fotos: 147
+tags: budines,veg
 - 75 g manteca
 - 100 g azúcar
 - 2 huevos
@@ -1920,6 +2064,7 @@ fotos: 147
 === Medialunas de la tía Mary
 @ dulce
 fotos: 148
+tags: te,panes,veg
 - 1/2 kg harina
 - Separo 1/4 de ese 1/2 y amaso junto con 150 g de manteca. Hago un bollo.
 - Los 3/4 sobrantes de harina amaso con 50 g de levadura, 1 vaso de leche, 2 huevos, 75 g de azúcar y 1 pizca de sal.
@@ -1934,6 +2079,7 @@ fotos: 148
 === Torta húngara de manzana (utilísima)
 @ dulce
 fotos: 149,150
+tags: tortas
 - Compota seca de manzana verde (1 1/2) en cubos con azúcar 1 taza (microondas).
 - Con el jugo de la manzana agregar gelatina sin sabor.
 # Crema pastelera
@@ -1948,6 +2094,7 @@ Pastelera: agregarle las manzanas, mezclar, verter la gelatina de a poco y agreg
 === Galletitas de chocolate para chocotorta
 @ dulce
 fotos: 150
+tags: te,masitas,veg
 - 200 g de manteca
 - 200 g azúcar
 (Batir.)
@@ -1961,6 +2108,7 @@ Incorporar todo y mezclar. Ponerle grageas de chocolate. Poner en molde y hornea
 === Macarons
 @ dulce
 fotos: 151
+tags: te,masitas,sintrigo,veg
 Merengue italiano. Harina de almendras con azúcar impalpable.
 12 a 15 minutos de horno.
 - Harina de almendras 125 g
@@ -1976,6 +2124,7 @@ Merengue italiano. Harina de almendras con azúcar impalpable.
 === Muhammara
 @ salado
 fotos: 152
+tags: internacional,ensaladas,veg
 - 2 morrones
 - 1/2 taza oliva
 - 1 cda. ají molido picante
@@ -1989,6 +2138,7 @@ Incorporar por último las nueces.
 === Budín navideño
 @ dulce
 fotos: 153,154
+tags: navidad,budines,veg
 - 1 taza de aceite
 - 1 1/2 taza de azúcar morena
 - 4 huevos
