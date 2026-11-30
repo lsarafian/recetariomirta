@@ -111,6 +111,8 @@ main{max-width:72rem;margin:0 auto;padding:0 max(1rem,env(safe-area-inset-right,
 .body hr{border:0;border-top:1px dashed var(--border);margin:1rem 0}
 .orig{border:2px solid #000;background:#fff;padding:.8rem}
 .orig figcaption{font:500 1.0rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.06em;color:var(--muted-fg);margin-bottom:.6rem;display:flex;justify-content:space-between;gap:1rem}
+.iglink{display:inline-block;margin:.2rem 0 .8rem;background:#000;color:#fff;font:600 1.05rem 'Manrope';padding:.7rem 1rem;text-decoration:none}
+.iglink:hover{background:#ffe14d;color:#000}
 .photos{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
 .photos a{display:block;border:1px solid var(--fg);background:#fff;line-height:0}
 .photos img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover}
@@ -173,7 +175,7 @@ const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','
 const pad = n => String(n).padStart(3,'0');
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const TAGS = [
-  {g:'Origen',k:'armenia',l:'Armenia'},{g:'Origen',k:'internacional',l:'Otras cocinas'},
+  {g:'Origen',k:'armenia',l:'Armenia'},{g:'Origen',k:'internacional',l:'Otras cocinas'},{g:'Origen',k:'instagram',l:'De Instagram'},
   {g:'Ocasión',k:'navidad',l:'Navidad y Fin de Año'},{g:'Ocasión',k:'pascua',l:'Pascua'},{g:'Ocasión',k:'te',l:'Para el té'},
   {g:'Tipo',k:'principal',l:'Platos principales'},{g:'Tipo',k:'picar',l:'Para picar'},{g:'Tipo',k:'ensaladas',l:'Ensaladas y salsas'},{g:'Tipo',k:'panes',l:'Panes y masas'},{g:'Tipo',k:'budines',l:'Budines'},{g:'Tipo',k:'tortas',l:'Tortas y tartas'},{g:'Tipo',k:'masitas',l:'Masitas y galletitas'},{g:'Tipo',k:'postres',l:'Postres y cremas'},
   {g:'Dieta',k:'veg',l:'Vegetariano'},{g:'Dieta',k:'sintrigo',l:'Sin harina de trigo'}
@@ -194,6 +196,11 @@ function hl(text,terms){
   return out+(open?'</mark>':'');
 }
 
+function igHTML(r){
+  const link=r.link&&/^https:\/\//.test(r.link)?`<a class="iglink" href="${esc(r.link)}" target="_blank" rel="noopener">Ver el Reel en Instagram ↗</a>`:'';
+  const shots=r.fotos.map((f,k)=>`<a href="img/ig/${esc(String(f))}" data-lb><img loading="lazy" decoding="async" src="img/ig/${esc(String(f))}" alt="Captura del Reel de ${esc(r.titulo)} (${k+1} de ${r.fotos.length})"></a>`).join('');
+  return `<figure class="orig"><figcaption><span>Receta de Instagram</span></figcaption>${link}${shots?`<div class="photos">${shots}</div>`:''}</figure>`;
+}
 function bodyHTML(r,t=[]){
   let h='', list=false;
   for(const b of r.bloques){
@@ -216,9 +223,9 @@ function render(){
       ${rs.map(r=>`<article class="recipe" id="${r.id}" data-r="${r.id}">
         <header><div class="num">Receta ${r.n} · ${s.name}</div><h3>${esc(r.titulo)}</h3><div class="rtags">${r.tags.filter(t=>TAGL[t]).map(t=>`<button type="button" class="chip" data-tag="${t}" aria-pressed="false">${TAGL[t]}</button>`).join('')}</div></header>
         <div class="body">${bodyHTML(r)}</div>
-        <figure class="orig"><figcaption><span>Página original${r.fotos.length>1?'s':''}</span><span>Foto ${r.fotos.join(', ')}</span></figcaption>
+        ${r.tags.includes('instagram')?igHTML(r):`<figure class="orig"><figcaption><span>Página original${r.fotos.length>1?'s':''}</span><span>Foto ${r.fotos.join(', ')}</span></figcaption>
           <div class="photos">${r.fotos.map((f,k)=>`<a href="img/${pad(f)}.jpg" data-lb><img loading="lazy" decoding="async" src="img/${pad(f)}.jpg" alt="Página original de ${esc(r.titulo)}${r.fotos.length>1?' ('+(k+1)+' de '+r.fotos.length+')':''}" width="1050" height="1400"></a>`).join('')}</div>
-        </figure>
+        </figure>`}
         <a class="top" href="#${s.id}">↑ Volver al índice de ${s.name.toLowerCase()}</a>
       </article>`).join('')}
     </section>`;
