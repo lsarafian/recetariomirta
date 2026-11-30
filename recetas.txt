@@ -283,7 +283,7 @@ Cocinar a 220 °C 20 min.
 Luego pincelar con agua.
 
 === Medialunas de hojaldre (María Rosa)
-@ salado
+@ dulce
 fotos: 24
 - 1 kg de harina
 - 100 g de levadura
@@ -306,7 +306,7 @@ fotos: 25
 - Cantidad necesaria de leche
 
 === Medialunas (Clarín)
-@ salado
+@ dulce
 fotos: 26
 - 50 g de levadura
 - 1/2 taza de agua tibia
@@ -318,7 +318,7 @@ fotos: 26
 Poner la levadura, la cucharadita de azúcar y de harina con el agua tibia y batir hasta que se formen globitos.
 
 === Coluria de levadura
-@ salado
+@ dulce
 fotos: 27
 - 3 huevos
 - 1 manteca
@@ -442,7 +442,7 @@ Cuando empieza a hervir hay que sacar la espuma.
 Cocinar 40 minutos.
 
 === Torta de merengue turrón
-@ salado
+@ dulce
 fotos: 38
 Merengue italiano (seco) con crema y fruta.
 - 5 claras
@@ -526,7 +526,7 @@ fotos: 43,155
 Cubrir con crema y queso rallado.
 
 === Panellets de Cataluña
-@ salado
+@ dulce
 fotos: 43,155
 - 250 g harina de almendras
 - 175 g de azúcar blanco
@@ -792,7 +792,7 @@ fotos: 64
 - Blanco c/n
 
 === Masa para empanadas
-@ dulce
+@ salado
 fotos: 65
 - 500 g harina
 - 80 g manteca
@@ -930,7 +930,7 @@ fotos: 74
 - Un poco de Karo
 
 === Tartaletas saladas
-@ dulce
+@ salado
 fotos: 74
 - 200 de harina
 - 100 de manteca
@@ -1974,7 +1974,7 @@ Merengue italiano. Harina de almendras con azúcar impalpable.
 - Colorante
 
 === Muhammara
-@ dulce
+@ salado
 fotos: 152
 - 2 morrones
 - 1/2 taza oliva

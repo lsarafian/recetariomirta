@@ -1,6 +1,6 @@
 # Recetario Mirtinki
 
-Digitalización del cuaderno de recetas de Mirta, página por página: 150 recetas (54 saladas y 96 dulces) con la foto original debajo de cada una.
+Digitalización del cuaderno de recetas de Mirta, página por página: 150 recetas (52 saladas y 98 dulces) con la foto original debajo de cada una.
 
 - `index.html` – el sitio (estático, se abre directo o se publica en Vercel/GitHub Pages).
 - `img/` – las 155 fotos del cuaderno, en el orden original.
