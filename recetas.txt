@@ -1,0 +1,2012 @@
+# Formato: "=== Título" | "@ salado|dulce" | "fotos: n,n" | "# Subtítulo" | "- ingrediente" | texto libre = preparación/notas
+
+=== Manti
+@ salado
+fotos: 1
+- 1/2 kg de grano de pecho o rosbif (picado)
+- 2 cebollas medianas
+- Sal
+- Pimienta
+- Comino
+- Caldo con carnaza común o Caracú
+
+=== Coluria salada
+@ salado
+fotos: 2
+- 1 taza de manteca
+- 2 tazas de aceite de maíz
+- 1 taza de agua
+- 1 cdita. de mahleb molido
+- 1 cdita. de semilla sev cntig
+- 1 cdita. de sal fina
+- 1 huevo para pintar
+- Sésamo
+- Harina leudante
+
+=== Dolma
+@ salado
+fotos: 3
+- 1 1/2 kg de grano de pecho
+- 3 cebollas grandes
+- Perejil
+- 1 kg de tomate
+- 2 morrones picados
+- Nané
+- 1 taza mediana de arroz
+
+=== Tiropita
+@ salado
+fotos: 4
+- 1 kg de queso feta
+- 2 1/2 tazas de leche
+- 1 1/2 taza de manteca o margarina
+- 1 kg de hojaldre
+
+=== Sensek
+@ salado
+fotos: 5
+- Harina 1/2 kg
+- Huevo 1
+- Agua
+- Levadura 10 a 15 g
+Ni dura ni blanda.
+- Carne picada común sin grasa 1/2 kg
+- Tomate y cebolla
+- Sal, pimienta y ají molido
+
+=== Peceto a la naranja
+@ salado
+fotos: 6
+- 1 vaso de naranja (jugo)
+- 1 lata de tomate (o natural)
+- 1 vaso de vino blanco
+- 1 vaso de caldo de carne
+- 3 cebollas picadas
+- Nueces
+
+=== Suberek (2 tepsi)
+@ salado
+fotos: 7
+- 800 g de harina 0000 (1200 g)
+- 6 huevos (10 huevos)
+- Sal: 1 cucharada
+- 1/2 pocillo de agua (1 1/2 de agua)
+# Relleno
+- Muzzarella 500
+- Mantecoso 500 (2 kg)
+- Manteca 250 g (150/50)
+Formar 24 bollos (8 de 90 g y 16 de 70 g), de los cuales 8 más grandes y crudos, 16 más chicos y cocidos.
+Cada tepsi lleva: 2 crudos abajo / 2 cocidos / queso / 4 cocidos / queso / 2 cocidos y 2 crudos.
+
+=== Pizza
+@ salado
+fotos: 8
+- 1/2 kg de harina
+- 25 g de levadura
+- Aceite, sal, leche y agua tibia
+
+=== Pan keto
+@ salado
+fotos: 8
+En un bol para microondas: 1 huevo, una cucharada de pasta de maní (batir), 1 cucharada de polvo de hornear. Batir un poco más.
+Llevar al microondas 2 minutos. Podés rellenar con jamón y queso.
+
+=== Herize
+@ salado
+fotos: 9
+- 1/2 kg de trigo
+- 1,800 kg de carne
+- Sal (pimienta, poco)
+
+=== Champiñones rellenos
+@ salado
+fotos: 10
+- 2 cebollas
+- Echalotes (un poco)
+- Salsa de champiñones Maggi
+- Queso roquefort (un poco)
+- Coñac y vino blanco
+- Crema de leche y sal
+Picar la cebolla y los cabitos de los champiñones. Rehogar con manteca y agregarle queso roquefort rallado, coñac y vino blanco.
+Rellenar los champiñones y poner en una asadera con la crema, sal y gratinar unos 15 minutos.
+
+=== Masa para pizza sin gluten (2 pizzas)
+@ salado
+fotos: 11
+- 180 g harina de arroz blanco
+- 70 g almidón de tapioca
+- 50 g fécula de patata
+- 285-300 g de agua
+- 6 g sal
+- 2 g de levadura seca
+- 10 g aceite de oliva
+- 5 g de psyllium husk (imprescindible)
+
+=== Les meyin (para 2 personas)
+@ salado
+fotos: 12
+- 1/2 kg de grano de pecho o (tapa de asado) picada
+- 1/2 kg de harina (masa para pizza)
+- 2 cebollas
+- Perejil (bastante)
+- 1 morrón (colorado)
+- 1/4 kg de tomate perita
+- Sal
+- Pimienta
+- Pimentón
+
+=== Chips
+@ salado
+fotos: 13
+- 2 pocillos de leche tibia
+- 60 g de levadura
+- 6 yemas
+- 200 g de manteca (temp. ambiente)
+- 4 cucharadas soperas de azúcar impalpable
+- 400 g de harina
+- 1 cucharadita de sal
+Batir con madera.
+Placa enmantecada y enharinada.
+Horno moderado 15 min.
+
+=== Suberek (tepsi grande)
+@ salado
+fotos: 14
+Tepsi grande → bollos de 65 g y 55 g.
+Tepsi chico → bollos 40 g y 30 g.
+
+=== Masa de empanadas sin TACC (Marta)
+@ salado
+fotos: 15
+- 1 cdita. goma xántica
+- 1 cdita. polvo de hornear
+- 2 huevos
+- 4 cdas. de aceite
+- Agua (necesaria)
+- 200 g mandioca
+- 200 g maicena
+- 100 g leche en polvo
+Para masa de pizza o lehmeyin: los ingredientes de arriba más 20 g de levadura seca preactivada.
+Dejar levar 20 minutos.
+
+=== Pan danés
+@ salado
+fotos: 16
+- 500 g de harina
+- 1 cdita. de sal
+- 1 cucharada sop. de azúcar
+- 25 g de levadura
+- 1 taza de leche tibia
+- 1/2 taza de manteca
+- Huevo batido para pintar
+
+=== Falafel
+@ salado
+fotos: 17
+- 500 g garbanzo fresco
+- 1 kg cebolla
+- 20 g perejil
+- 20 g cilantro
+- 2 dientes de ajo
+- C/s harina (aprox. 100 g)
+- Pimentón
+- Pimienta
+- Sal
+- Comino 3 cdas.
+
+=== Rollitos de jamón
+@ salado
+fotos: 18
+- Blanco de apio
+- 10 tajadas de jamón cocido en el n.° (3,5)
+- 1 manzana verde
+- 150 g de queso fontina
+- 1 lata de atún
+- Mayonesa
+- 50 g de nueces picadas
+- 1 cdita. de mostaza
+- Sal
+- Pimienta
+- Morrones
+- Jugo de limón (para que no se oxiden)
+
+=== Panqueques
+@ salado
+fotos: 19
+- 2 litros de leche
+- 3 huevos
+Sal, batir y agregar harina a gusto.
+# Relleno
+- Espinaca 4 paquetes
+- Grano de pecho (picado 2 veces)
+- Sal, nuez moscada, pimienta
+- 2 huevos, queso de rallar
+# Salsa blanca
+- 1 manteca
+- 4 cucharadas de harina
+Agregar leche y revolver a fuego lento.
+
+=== Kefte
+@ salado
+fotos: 20
+- 1 kg de grano de pecho
+- 1/4 kg de grasa
+- Nalga 1 kg en un pedazo
+- Burgol extra fino
+- 3/4 de cebolla con sal
+- 2 tazas de carne
+- 1 1/2 tazas de burgol
+- Sémola
+
+=== Pan de amapola
+@ salado
+fotos: 21
+- 1/2 kg de harina
+- 25 g de levadura
+- 1 taza de leche
+- 1 taza de agua
+- 60 g de manteca
+- Sal, azúcar un poquito
+
+=== Pan casero
+@ salado
+fotos: 21
+- 1 kg de harina
+- 50 g de levadura
+- 2 cditas. de azúcar
+- 3/4 de manteca
+Amasar con leche.
+
+=== Pan de Cremona hojaldrado
+@ salado
+fotos: 22,23
+Para 2 panes.
+# Para la masa
+- 15 g de levadura
+- 75 g de grasa o margarina
+- 15 g de sal
+- 250 cc de agua fría
+- 500 g de harina (4 0)
+# Para el empaste
+- 125 g de grasa o margarina
+- 50 g de harina
+# Preparación
+Desgranar la levadura, agregarle la grasa o margarina (blanda), la sal y el agua fría; mezclar y añadir de a poco la harina. Sobar hasta obtener un bollo tierno y liso. Tapar en bolsa y descansar 10 min.
+- Ablandar la masa y formar una pasta con la harina.
+- Estirar la masa en forma rectangular y cubrir la mitad con el empaste, espolvorear con harina y doblar por la mitad apretando los bordes para que no salga la grasa.
+- Estirar y volver a doblar al medio.
+- Repetir la operación 4 veces más; son 6 en total.
+- Si la masa no se puede estirar, dejar descansar 10 minutos entre vuelta y vuelta.
+- Estirar la masa hasta 2 cm de espesor, cortar rectangular de 45 cm x 14 cm (2), espolvorear con harina y doblar por la mitad. Hacerle los cortes con cuchillo filoso.
+Poner en placa enmantecada.
+Cocinar a 220 °C 20 min.
+Luego pincelar con agua.
+
+=== Medialunas de hojaldre (María Rosa)
+@ salado
+fotos: 24
+- 1 kg de harina
+- 100 g de levadura
+- 400 g de leche
+- 125 g de azúcar
+- 350 g de manteca
+- 3 huevos
+- Vainilla y ralladura de limón
+1 de 3, 1 de 4 y 1 de 3.
+
+=== Scons de queso
+@ salado
+fotos: 25
+- 250 g de harina 0000
+- 1 cdita. de polvo de hornear
+- 1 pizca de sal
+- 50 g de manteca
+- 125 g de queso rallado
+- 1 1/2 cucharadas de crema de leche
+- Cantidad necesaria de leche
+
+=== Medialunas (Clarín)
+@ salado
+fotos: 26
+- 50 g de levadura
+- 1/2 taza de agua tibia
+- 1/2 taza y 1 cucharadita de azúcar
+- Leche tibia 1 taza
+- 1/2 taza de margarina derretida
+- 3/4 kg y 1 cucharada de harina
+- Ralladura de 1 limón
+Poner la levadura, la cucharadita de azúcar y de harina con el agua tibia y batir hasta que se formen globitos.
+
+=== Coluria de levadura
+@ salado
+fotos: 27
+- 3 huevos
+- 1 manteca
+- 1 taza de azúcar
+- Chicle (mástica) 2 o 3 granos
+- Vainilla 1 cdita.
+- 2 cdas. de levadura
+- Leche lo necesario (como 2 tazas)
+- 1 kg de harina
+
+=== Palitos salados
+@ salado
+fotos: 28
+- 200 g de manteca
+- 4 tazas de harina
+- Leche cantidad necesaria 1 1/2
+
+=== Cazuela (para 10 personas)
+@ salado
+fotos: 29
+- 2 kg de mejillones
+- 2 kg de calamares
+- 1/4 kg de langostinos enteros
+- 1/4 kg de camarones pelados
+- 2 cebollas medianas
+- 4 cabezas de ajo
+- 2 latas de tomate
+- Pimentón (abundante)
+- Ají molido, pimienta
+Cocinar en la salsa los calamares (20') y cocinar aparte las cabezas de los calamares.
+Hervir los mejillones y luego colar el agua para luego utilizarla en el arroz.
+El arroz colocarlo cuando lleguen los comensales.
+
+=== Tarta de cebollas
+@ salado
+fotos: 30
+# Masa
+- 120 g de manteca
+- 2 tazas de harina
+- Sal, pimienta, nuez moscada
+- 1 huevo
+- Leche
+# Relleno
+- 1 kg de cebolla
+- 1/2 taza de queso rallado
+- 4 huevos
+- 3/4 de crema de leche
+
+=== Vostania
+@ salado
+fotos: 31
+# Ingredientes
+- Lentejas 1 taza
+- 1 taza de trigo (grueso)
+- 1 berenjena
+- 1 tomate
+- Sal, menta seca, pimienta
+- Ajo molido (picado fino)
+Hervir las lentejas con abundante agua. A media cocción agregarles las verduras, cortadas en cubos. Luego el trigo grueso.
+Condimentar con la sal, pimienta. Al servir con el cucharón se le agrega la menta y el ajo picado.
+
+=== Té para limpiar el hígado, reduce el azúcar, colesterol
+@ salado
+fotos: 32
+- 2 manzanas (cáscaras)
+- 1/2 cucharada de canela
+- 7 clavos de olor
+- 3 hojas de laurel
+- Y agua
+Hervir 8 minutos y dejar descansar.
+
+=== Kefté de lentejas partidas
+@ salado
+fotos: 33,34
+- 1 taza de lentejas partidas
+- 1 taza de trigo doble fino (extra fino)
+- 100 g de manteca
+- 1 cebolla mediana
+- 2 morrones
+- 1 manojo de perejil
+- Sal
+# Preparación
+Poner tres tazas de agua en una cacerola. Agregar las lentejas y colocar al fuego; cuando rompa el hervor tirar esa primer agua de cocción. Volver a hervir con un ají y unas ramitas de perejil y sal.
+Hervir hasta notar que las lentejas están cocidas.
+Colocar el trigo en un recipiente, volcar las lentejas con un poco del agua de cocción (caliente). Retirar el ají y el perejil. Tapar y dejar reposar más o menos una hora.
+Mientras tanto, picar finamente la cebolla y el ají, dorarlos con la manteca y volcarlo todo sobre el trigo y la lenteja. Unir todo amasando bien. Agregar el perejil bien picado y si se quiere ají molido.
+Tomar porciones con la mano y formar los keftés apretando con el puño.
+Acomodarlos en una fuente y servir preferentemente tibio.
+
+=== Tartaletas saladas
+@ salado
+fotos: 35
+Procesar:
+- 1 taza de harina con sal
+- 2 cucharadas de queso rallado
+- 75 g de manteca fría
+- 1 huevo
+Hornear 7 min.
+
+=== Masitas saladas
+@ salado
+fotos: 36
+- 400 g de manteca
+- 2 huevos
+- 1 vaso de agua
+- 1 paquete de Blancaflor
+- 1 cucharadita de bajar (sic)
+Manteca con harina (mezclar con la mano).
+Poner los 2 huevos y amasar. Dejar descansar.
+
+=== Chutney de duraznos
+@ salado
+fotos: 37
+- 1 cebolla
+- 3 duraznos
+- 1 taza vinagre de alcohol
+- 1/2 cucharadita de sal
+- 1 cuc. azúcar
+- 1 cucharada de cúrcuma
+Cuando empieza a hervir hay que sacar la espuma.
+Cocinar 40 minutos.
+
+=== Torta de merengue turrón
+@ salado
+fotos: 38
+Merengue italiano (seco) con crema y fruta.
+- 5 claras
+- 150 g azúcar
+- 50 g impalpable
+- 200 g copos de arroz
+Cuando esté listo se le agrega el azúcar impalpable y luego los copos de arroz. Se coloca en un molde. Horno 120, 40'.
+- 5 claras
+- 200 azúcar
+- 80 agua
+- 250 crema
+- 100 g de pasas de uva
+- 50 g de almendras
+- 50 g de nueces
+- 50 g de cayú
+# Relleno
+Merengue italiano, se le agrega fruta seca y luego la crema semi batida.
+
+=== Chutney de tomate
+@ salado
+fotos: 39
+- Tomates 5 unidades
+- Cebolla 1
+- Vinagre de vino 4 cc.
+- Chile rojo 1 cc.
+- Azúcar morena 4 cc.
+- Limón 1 unidad
+- Aceite de oliva 1 cuch.
+- Cilantro 1/2 cc.
+- Jengibre
+Picar la cebolla muy finita, rehogar con el aceite. Cuando está cocido agregar el vinagre, azúcar, tomate. Agregar el jugo de un limón, jengibre y dejar cocinar más.
+
+=== Kete (tía Zevart)
+@ salado
+fotos: 40
+- 3 huevos
+- 1 kg de harina (0000)
+- 50 g de levadura
+Amasar con leche cant. necesaria.
+- 1 manteca
+- 1/2 margarina
+- 2 pocillos aceite
+Salen 7 kete, de los cuales a la mitad se agrega horiz.
+- 1 cuchara de mahleb
+# Horiz
+- 9 cucharadas de harina
+- 1 pizca de sal
+
+=== Galletitas de queso
+@ salado
+fotos: 41
+- Harina 0000 150 g
+- Manteca 150 g
+- Huevo 3
+- Queso de rallar 150 g
+- Sal 25 g
+Armar todo y unir sin amasar (como tarta).
+A la heladera un poco.
+Estirar con palote y agujerear como queso.
+Horno caliente 10 minutos.
+
+=== Pasta de jamón
+@ salado
+fotos: 42
+- 200 g de jamón → multiprocesadora
+- 200 g de queso crema
+- 100 g de yogur (o 80 g)
+- Sal y pimienta
+Procesar jamón y queso y luego agregar el yogur.
+
+=== Scons queso
+@ salado
+fotos: 43,155
+- 300 g de harina leudante
+- 300 g de crema de leche
+- 100/120 g queso rallado
+- 80 g queso azul
+- 1/2 cdita. de sal
+- Pimienta negra
+- Hierbas frescas (tomillo fresco)
+Cubrir con crema y queso rallado.
+
+=== Panellets de Cataluña
+@ salado
+fotos: 43,155
+- 250 g harina de almendras
+- 175 g de azúcar blanco
+- 70 ml de agua
+- 2 huevos
+- 120 g de almendras
+
+=== Bak kefte
+@ salado
+fotos: 44,45
+# Ingredientes
+- 1/2 kg de trigo (extra fino)
+- 300 g de garbanzos
+- 300 g de cebollas
+- 5 cucharadas pasta de sésamo (tahín)
+- Sal, pimienta negra (a gusto)
+- Harina 3 o 4 cucharadas
+# Preparación
+- Hervir los garbanzos hasta que estén tiernos y guardar el caldo.
+- Remojar el trigo con 3 tazas del caldo de garbanzo bien hervido y caliente.
+- Tapar con un lienzo y dejar descansar. Mientras tanto preparar el relleno: cortar la cebolla bien fina (pluma), salarla, dejar que largue su jugo, luego lavar y escurrirla.
+- Mezclar con el garbanzo procesado (dejar enfriar en heladera).
+# Sugerencia
+Acompañar con compota de pasas, orejones, damascos, manzana, verde, etc.
+Cada 1/2 kg de fruta 200 g de azúcar y líquido a gusto.
+
+=== Ches bereg (sopa de masa)
+@ salado
+fotos: 46
+# Masa
+- 1/2 kg de harina
+- 2 huevos
+- 1/2 kg colita de cuadril
+- 1/4 kg de garbanzos
+- 1 lata de conserva de tomate
+
+=== Sarma frío de acelga
+@ salado
+fotos: 46
+- 1/2 kg de cebolla
+- 1 morrón rojo grande
+- 2 tazas de arroz
+- Acelga (cantidad necesaria)
+- Pimienta, pimentón, tomate y conserva de tomate
+
+=== Entraña trenzada
+@ salado
+fotos: 47
+Entraña grande (novillo) pelada.
+Cortar la entraña dejando una parte unida, como una trenza en tres.
+Entreverar panceta ahumada.
+Cocinar en parrilla o en…
+
+=== Sushi
+@ salado
+fotos: 48
+- Arroz doble Carolina 1/2 kg
+- Agua la misma cantidad
+- 75 cm³ de vinagre de arroz
+- 75 g de azúcar
+- Pizca de sal
+
+=== Ensaladas: tomate y ananá
+@ salado
+fotos: 49
+# Aderezo
+- Sal, pimienta, jugo de limón
+- 1 cucharada de mostaza
+- 1/4 taza kétchup
+- Aceite 1/2 taza
+- Nueces y aceitunas verdes 10
+Cortar ananá en trozos chicos.
+Cortar tomate en trozos chicos.
+Un corazón de apio.
+
+=== Ensalada de espárragos
+@ salado
+fotos: 50
+- Lechuga morada como base
+- Espárragos blanqueados
+- Muzzarella de búfala
+- Perejil, ciboulette, jugo de limón, aceite de oliva, vinagre, sal y pimienta
+- Hilos de limón cocidos
+
+=== Aderezo para langostino
+@ salado
+fotos: 51
+- Salsa de soja
+- Jugo de limón
+- Ajo picado
+(Para el langostino.) Poner en la plancha, cocinar muy poquito.
+Cebolla roja finita pluma sobre colchón de lechugas. Palta sobre colchón y un mango fileteado.
+# Vinagreta
+Sal, aceite de oliva y limón.
+Decorar con los langostinos.
+
+=== Ensalada de brócoli
+@ salado
+fotos: 52
+Panceta sartén, agregar azúcar y aceto.
+# Vinagreta
+- 1 cdita. queso blanco
+- Aceite de oliva, sal y pimienta
+- Queso azul desgranado
+Acomodar brócolis en una fuente, blanqueados. Nueces, vinagreta.
+
+=== Tarta de champiñón
+@ salado
+fotos: 53
+# Masa
+- 200 g manteca fría
+- 380 g de harina 0000
+- 3 cucharadas de queso rallado
+- Pimienta, nuez moscada, sal
+- 1 o 2 cucharadas de agua fría
+# Relleno
+- 1 bandejita de champiñones
+- 2 cebollas medianas (caramelizadas)
+- 2 huevos
+- Crema de leche 2 o 3 cucharadas
+- 1 cuchara de maicena
+- Queso de rallar
+Cocinar todo en crudo.
+
+=== Gurabié
+@ dulce
+fotos: 54
+- 1 1/2 pan de manteca o margarina
+- 100 g de azúcar impalpable
+- Anís una copita
+Batir estos ingredientes hasta que se forme una crema. Luego agregar de a poco 1/2 kg de harina 0000.
+¡Cocción 4 minutos!
+
+=== Gurabié de Diana
+@ dulce
+fotos: 54
+- 200 g de manteca
+- 1 cucharada de azúcar
+- 1 cucharada de azúcar impalpable
+- Coñac 1 copita
+- 1 taza de nueces
+- 360 g de harina o menos
+
+=== Coluria
+@ dulce
+fotos: 55
+- 1 pan de manteca
+- 1/2 vaso de azúcar
+- 3/4 vaso de leche
+- 1/2 vaso de aceite
+- Vainilla líquida un poco
+- Harina Blancaflor leudante cantidad necesaria
+- 1 mahleb
+
+=== Garrapiñada
+@ dulce
+fotos: 55
+- 1 vaso de almendras
+- 1/2 de azúcar
+- 1/4 de agua
+
+=== Budín Adriana con manzanas
+@ dulce
+fotos: 56
+- 2 huevos
+- 2 tazas de harina leudante
+- 1 1/4 taza de azúcar
+- 1/2 de aceite
+- 3/4 de leche
+- Un chorrito de vainilla líquida
+- 2 manzanas verdes en lo posible, cortadas fileteadas, con un poquito de canela
+Mezclar todo menos la manzana. Intercalar en la budinera: masa, manzanas, masa.
+
+=== Masa para el café
+@ dulce
+fotos: 57
+- 4 yemas con 100 g azúcar
+- 1 barra de chocolate picado
+- 150 g nueces picadas
+(Mezclar.)
+- 4 claras con 100 g azúcar, batir a nieve
+Unir las dos preparaciones y poner en placa enmantecada y enharinada.
+Hornear en horno medio 30 minutos.
+
+=== Flan (Diana)
+@ dulce
+fotos: 58
+- 5 o 6 huevos
+- 6 cucharadas de azúcar
+- 3 tazas de leche
+(Al fuego, esperar que hierva.)
+- Esencia de vainilla
+- Caramelo (azúcar) en el savarín
+
+=== Flan de coco
+@ dulce
+fotos: 59
+- 3 latas de leche condensada
+- 3 latas de leche común
+- 8 o 10 cucharadas de coco rallado
+- 6 huevos
+Batir las yemas, agregar las leches, luego las claras a nieve y el coco rallado. Cocinar a baño María, en el horno medio.
+
+=== Budín de amapola y limón
+@ dulce
+fotos: 60
+- 4 huevos (medianos)
+- 180 g de harina
+- 125 g de azúcar
+- 100 g manteca
+- 20 g de semilla de amapola
+- 1 cdita. de polvo de hornear
+- Una pizca de sal
+- 3 limones
+- 100 g de azúcar impalpable
+Molde de 20 cm x 11 cm.
+Los huevos con el azúcar (batir). Añadir con colador la harina con el polvo de hornear y la sal. Seguir batiendo. Agregar la manteca, el limón, la ralladura de limón y la amapola.
+
+=== Budín marmolado
+@ dulce
+fotos: 61
+- 100 g de manteca
+- 1 1/4 taza de azúcar (250 g)
+- 3 huevos
+- Esencia de vainilla
+- 2 1/2 tazas de harina (300 g)
+- 3 cucharaditas de polvo de hornear
+- 1 pizca de sal
+- 3/4 taza de leche
+- 3 barras de chocolate (disueltas en 3 o 4 cucharadas de leche)
+Horno moderado (1 hora).
+
+=== Tarta tenerina chocolate (tipo brownie)
+@ dulce
+fotos: 62,63
+Tartera de 22 cm. Horno precalentado 175°.
+- 100 g de manteca
+- 200 g chocolate
+- 4 huevos
+- 50 g de harina 0000 (o maicena)
+- 150 g de azúcar
+Derretir la manteca con el chocolate. Batir las yemas con la mitad del azúcar. Por otro lado batir las claras con la otra mitad del azúcar. Agregar el chocolate a las yemas y luego la harina tamizada en forma envolvente, y luego las claras también en forma envolvente.
+Lo volcás en la tartera enmantecada y enharinada.
+Hornear hasta que cuando introducís el palillo salga un grumo.
+
+=== Masitas de jengibre
+@ dulce
+fotos: 64
+- 60 g de manteca
+- 60 g de azúcar mascabo o rubia
+- 28,5 g de huevos
+- 60 g de miel
+- 200 g de harina
+- 5 g de jengibre en polvo
+- 1 g de canela molida
+- 1 g de nuez moscada
+- 1 g de sal
+# Glasé real
+- 75 g de azúcar imp.
+- 1/2 cdita. de agua (clara de huevo)
+- 2 g de albúmina en polvo
+- Colorantes comestibles
+- Blanco c/n
+
+=== Masa para empanadas
+@ dulce
+fotos: 65
+- 500 g harina
+- 80 g manteca
+- 200 cm³ agua
+- 10 g sal
+
+=== Galletitas
+@ dulce
+fotos: 66
+- 150 de manteca/crema
+- 120 de azúcar común
+- Esencia de vainilla y ralladura de naranja o limón
+- 1 huevo
+- 300 g harina común
+- 1 cucharadita de leudante Royal
+Le podés poner dulce. Esta masa va para todo tipo de galletitas.
+No hay que amasar mucho.
+Horno moderado.
+
+=== Masas armenias
+@ dulce
+fotos: 67
+- 400 g de manteca
+- 200 ml de agua caliente
+- 1 cdita. de bicarbonato
+- 1 pizca de sal
+- 750 o 800 g harina
+Almíbar con canela, clavo.
+
+=== Budín de amapolas (Ariel)
+@ dulce
+fotos: 68
+- Manteca 200 g
+- Azúcar 200 g
+- Ralladura de limón 1 u. o naranja
+- Huevo 3 u., de a uno
+- Polvo de hornear 1 cucharadita
+- Amapola hidratada 70 g con leche
+- Harina 200 g
+- Jugo de limón 50 cc
+- Sal 1 pizca
+# Glaseado
+- Jugo de limón
+- Azúcar imp.
+- Cáscara de limón o naranja
+- Chocolate líquido
+
+=== Brownies Silvi
+@ dulce
+fotos: 69
+- 200 g de manteca
+- 190 g de chocolate
+- 4 huevos
+- 2 tazas de azúcar
+(Batir más.)
+- Harina 100 g
+- 1 cucharadita de Royal
+Horno 13 minutos.
+
+=== Brownies
+@ dulce
+fotos: 70
+- 3 huevos
+- 180 g de azúcar
+(Batir a punto cinta.)
+- 150 g de chocolate
+- 100 g de manteca
+(Derretir.)
+- Harina 0000 80 g
+Horno moderado a caliente 15 min.
+
+=== Brownies Melisa
+@ dulce
+fotos: 70
+- 5 huevos
+- 400 de azúcar
+(Batir.)
+- 300 de chocolate
+- 200 de manteca
+- Harina 150 g
+Horno muy caliente.
+
+=== Flan de frutas
+@ dulce
+fotos: 71
+- Kiwis, frutillas, manzanas y bananas
+- 3 tazas 1/2 de jugo de naranja
+- 1/2 taza de azúcar
+- 1/2 taza de almidón
+Cocinar hasta que esté espeso y agregar 1 cda. manteca y seguir revolviendo. Agregar a la fruta.
+A heladera.
+
+=== Budín de fruta seca
+@ dulce
+fotos: 72
+- 3 huevos
+- 180 g de azúcar
+- 250 g de nueces
+- 150 g de pasas rubias
+- 100 g de higos
+- 1 vaso de harina (150 g)
+- Esencia de vainilla
+Enmantecar y azucarar el molde, y antes de terminar la cocción rociar con jugo de limón.
+
+=== Sin título (masa arenada con relleno de limón)
+@ dulce
+fotos: 73
+- Manteca 180 g
+- Harina 0000 280 g
+- Azúcar imp. 150 g
+- Sal 1 pizca
+# Relleno
+- 4 huevos
+- Azúcar 1 3/4 taza
+- Harina 0000 3 cdas.
+- Pizca de sal
+- Jugo y ralladura de 2 limones
+- Leche 1/4 taza
+Enmantecar y enharinar una placa.
+Formar un arenado con la masa y forrar el molde.
+Para el relleno batir los huevos con la harina, la ralladura y la sal, y al final agregar el jugo de limón. Volcar la preparación sobre la base y llevar al horno precalentado 180° hasta que se vea la preparación sólida. Dejar enfriar, cortar y espolvorear azúcar impalpable.
+
+=== Tarta de almendras, cajú y nueces
+@ dulce
+fotos: 74
+# Masa
+- 300 g de harina
+- 200 g de manteca
+- 100 g de azúcar impalpable
+- 1 huevo
+# Relleno
+- 400 g de fruta seca (nueces, cajú, almendras)
+- 300 g de miel
+- 80 g de manteca
+- Un poco de Karo
+
+=== Tartaletas saladas
+@ dulce
+fotos: 74
+- 200 de harina
+- 100 de manteca
+- Queso rallado
+- 1 huevo
+
+=== Budín de limón (Starbucks)
+@ dulce
+fotos: 75
+- 200 g harina
+- 8 g de polvo p. hornear y pizca de sal
+- 200 g de azúcar
+- 110 g de manteca blanda
+(Mezclar bien.)
+- Ralladura de 2 limones
+- 3 huevos, de a uno
+- 125 g de crema
+- 1 jugo de 1 (sopera) (utilizar cuchara 1)
+Incorporar la harina tamizada.
+Verter en molde.
+Horno a 180° 45 m.
+
+=== Torta de coco Tibú
+@ dulce
+fotos: 76
+- 200 g de manteca
+- 200 g de azúcar
+- 4 huevos
+- 1 cucharadita de vainilla
+(Batir bien.)
+- 300 g de harina
+- 1 cucharadita de Royal
+La mitad de la preparación colocarla en una asadera de 20 x 26 cm.
+Aparte mezclar 150 g de coco con 4 cucharadas de azúcar y 2 huevos. Agregarla sobre la otra mezcla.
+Al resto de la masa se le agrega 4 cucharadas de leche y verter sobre todo el resto. Espolvorear con azúcar.
+Hornear 40 min con horno moderado.
+
+=== Masitas
+@ dulce
+fotos: 77
+- 400 g de leche condensada
+- 250 g de coco
+- 1 cda. de manteca
+Colocar todo a calentar 6 minutos a fuego lento.
+Poner en heladera. Hacer bolitas y espolvorear con coco.
+
+=== Bocaditos de nuez
+@ dulce
+fotos: 77
+- 250 g de bizcochuelo
+- 250 g de dulce de leche
+- 50 g de nueces
+- 100 g de nueces para el exterior
+
+=== Finikia
+@ dulce
+fotos: 78
+- 1/2 taza de azúcar (1)
+- 1/2 taza de jugo de naranja (1)
+- 1 taza de aceite (2)
+- 1/4 margarina (25 g) (50)
+- 2 1/2 cucharaditas de Royal (5)
+- 1/4 cucharadita de bicarbonato (1/2)
+- 1 pizca de sal
+- Ralladura de una naranja
+- 1 pizca de clavo de olor
+# Almíbar
+- 2 tazas de azúcar
+- 3 cucharadas de miel
+- Agua 2 tazas
+- Jugo de limón
+
+=== Lengüitas
+@ dulce
+fotos: 79
+- Manteca 60 g ambiente
+- 30 g de azúcar
+- Esencia de vainilla
+(Batir, batir cremoso.)
+- 1 huevo, seguir batiendo
+- 60 g de harina tamizada (0000)
+Hacer palitos con una manga.
+Horno 170° 8 o 10 min.
+
+=== Pan dulce
+@ dulce
+fotos: 80,81
+- 80 g de levadura con leche
+- 100 g de harina
+Dejar reposar.
+- 6 huevos (o 5 si son grandes)
+- 1/4 kg de manteca (templada ambiente)
+- 400 g de azúcar
+# Mezclar
+- Esencia de vainilla
+- Agua de azahar
+- Ralladura de 1 limón
+- Coñac armenio
+- 1 kg de harina
+- 1 cucharada de miel
+Amasar golpeando y dejar levar 2 horas. Agregarle 700 g de frutas secas en forma de pionono y seguir amasando.
+Poner en el pirotín un poco más de la mitad y hornear durante 50 min (si son dos grandes) en horno suave.
+
+=== Torta Mary
+@ dulce
+fotos: 82
+- 2 1/2 tazas de harina leudante
+- 2 1/2 tazas de azúcar
+- 120 g de manteca blanda
+- 12 cucharadas cacao amargo
+- 1/2 taza de leche
+(Batir con batidora.)
+Agregar 4 huevos, 1/2 taza de leche. Batir con batidora 2 1/2 m.
+Enmantecar y enharinar. Verter la preparación en asadera grande.
+Horno moderado 15 m.
+
+=== Budín Armenig
+@ dulce
+fotos: 83
+- 6 yemas, 6 claras
+- 1 taza de azúcar + 6 cucharadas
+- 6 cucharas de harina
+- 2 cditas. de polvo de hornear
+- 1 pocillo de aceite
+- 2 cdas. de agua
+- 1 tableta de chocolate
+- 200 g de coco
+# Preparación
+Batir las yemas con las 6 c. de azúcar.
+Tamizar la harina con el polvo de hornear y añadir a la anterior.
+Agregar el aceite y el agua.
+Colocar la preparación en un molde de budín largo (enmantecado).
+Rallar el chocolate y tirar sobre.
+Batir las claras a punto nieve y agregar de a poco 1 taza de azúcar. Seguir batiendo y agregar el coco rallado. (Cocinar en moderado 25 a 30 min.)
+
+=== Coluria de levadura
+@ dulce
+fotos: 84
+- 3 huevos
+- 1 manteca
+- 1 taza de azúcar
+- Mástica 2 o 3 granos
+- 1 cda. de vainilla
+- 2 cdas. de levadura
+- Leche lo necesario (2 tazas)
+- 1 kg de harina
+
+=== Medialunas
+@ dulce
+fotos: 85
+- 300 manteca
+- 250 harina
+---
+- 750 harina
+- 3 huevos
+- 175 azúcar
+- 1 taza leche
+- 1 sal pizca
+- 80 g calza (sic)
+- 1 poco manteca, agregar
+- Esencia vainilla
+20 minutos x doblez: 3, 4, 3.
+Antes de cocinar pintar con huevo.
+Levar 5 horas.
+
+=== Medialunas hojaldre (María Rosa)
+@ dulce
+fotos: 86
+- 1 kg de harina
+- 100 g de levadura
+- 125 g de azúcar
+- 400 g de leche
+- 100 g de manteca (350 g de manteca)
+- 3 huevos
+- Vainilla y ralladura de limón
+
+=== Merengue seco al horno
+@ dulce
+fotos: 87
+6 claras con 200 g de azúcar, luego 200 de azúcar imp. con (una) cucharada de maicena.
+Se le puede agregar cacao.
+
+=== Peras al vino
+@ dulce
+fotos: 88
+1 litro de vino tinto.
+La cantidad de tazas que salgan, la misma cantidad de azúcar.
+Si no cubre agregar agua.
+Fuego al mínimo hasta que estén tiernas.
+
+=== Sin título (flautas de almendras)
+@ dulce
+fotos: 89
+- Almendras 200 g
+- Agua 50 g
+- Azúcar 250 g
+- Bicarbonato 5 g
+- Canela y clavo a gusto
+- Semilla de anís 5 g
+- Huevos 3
+- Harina 400 g
+Unir los líquidos y los secos y formar dos flautas.
+Horno 160° 30 m.
+Cortar en rebanadas y tostar 8 m.
+Hacer la mitad de la receta porque sale bastante.
+
+=== Flan de frutas
+@ dulce
+fotos: 90
+- 3 manzanas
+- 3 bananas
+- 6 naranjas de jugo
+La misma cantidad de jugo agregar de agua.
+- 6 cucharas de azúcar
+- 6 cucharas de maicena
+Cocinar 15 minutos.
+
+=== Torta húmeda de chocolate
+@ dulce
+fotos: 91
+Molde 24 cm.
+- 250 g de chocolate negro
+- 120 g de manteca
+(Derretir.)
+Agregar 5 yemas de a una.
+- 230 g de azúcar rubia o común
+- 1 cucharada de cacao amargo
+- 1 chorrito de vainilla
+Agregar las claras batidas a nieve.
+- 60 g de harina 0000
+Calentar el horno 170 °C, 30 m.
+Forrar y enmantecar. Agregar la preparación.
+
+=== Merengue francés
+@ dulce
+fotos: 92
+Para una torta mediana.
+- 5 claras
+- 350 g de azúcar imp.
+Batir las claras con batidora. Comenzar con mínimo y aumentar. Luego agregar de a poco el azúcar impalpable tamizado.
+Seguir batiendo hasta que tome color brilloso y endurezca.
+Se puede meter al horno para dorar.
+
+=== Scons de arándanos
+@ dulce
+fotos: 93
+- Ralladura de 1 limón, mezclar con 6 cucharadas de azúcar
+- 2 tazas de harina
+- 2 polvo de hornear
+- 1 pizca de sal
+- 1/2 taza manteca fría
+- 1 huevo
+- 3/4 taza de crema
+- 1 taza de arándanos
+Pincelar con crema y azúcar.
+
+=== Budín de ciruelas
+@ dulce
+fotos: 94,95
+- 1 taza de ciruelas secas
+- 1 taza de azúcar
+- 1/2 cucharadita de canela
+- 1/2 cucharadita de clavo de olor
+- 1 pizca de sal
+- 1/3 de taza de manteca
+- 1 taza de agua caliente
+- 2 tazas de harina
+- 1 cucharadita de polvo de hornear
+- 1 huevo
+Colocar en una cacerola las ciruelas cortadas en trozos pequeños, el azúcar, la canela, el clavo de olor, la sal, la manteca y el agua caliente.
+Cocinar lentamente hasta que las ciruelas estén tiernas.
+Dejar enfriar 30 min.
+Tamizar juntos la harina y el polvo de hornear.
+Agregar a las ciruelas revolviendo con suavidad.
+Unir con el huevo batido.
+Poner la preparación en un molde para budín enmantecado y enharinado.
+Llevar a horno precalentado de moderado a fuerte, cocinar durante 40 min.
+Retirar, desmoldar y enfriar.
+
+=== Budín o torta de coco (Sardarabad)
+@ dulce
+fotos: 96,97
+- 6 yemas
+- 6 claras
+- 1 taza de azúcar + 6 cucharadas
+- 6 cucharadas de harina
+- 2 cucharaditas de polvo de hornear
+- 1 pocillo de aceite Mazola
+- 1 tableta de chocolate Águila
+- 200 g de coco
+- Batir las yemas con 6 cucharadas de azúcar.
+- Agregar la harina con el polvo de hornear (tamizado), con el aceite y el agua.
+- Poner en el molde con papel manteca.
+- Rallar el chocolate y poner arriba.
+- Batir las claras y agregarle la taza de azúcar, luego el coco rallado y revolver. Poner arriba.
+Horno 25 a 30 minutos.
+
+=== Bolsagan cheureg
+@ dulce
+fotos: 98,99
+- 5 huevos
+- 1 manteca o margarina
+- 1 taza 1/2 de azúcar
+- 2 cucharaditas de mahleb
+- 1/4 de cucharadita de sal
+- 2 cucharadas de levadura
+- 7 1/2 tazas de harina
+- Sésamo
+- Leche cantidad necesaria, 1 taza
+Poner los huevos, el azúcar y batir con la mano.
+Agregar de a poco la harina con la sal. Poner la levadura con la leche, dejar levar y agregar a la harina y dejar leudar.
+Trenzar y dejar leudar y luego poner el huevo y el sésamo.
+
+=== Masa de hojaldre
+@ dulce
+fotos: 100
+- 500 g de harina. Sacar 1/4 para amasar la manteca.
+- 450 g de manteca (amasar con la manteca)
+- 1 taza de agua con 1 cucharadita de limón
+- Una pizca de sal (1 cucharadita)
+Si se quiere guardar se puede ya amasado con todos los dobleces.
+El 1.er doblez en cuatro y los restantes 3 de tres.
+Con 500 g de harina salen 50 fosforitos.
+
+=== Garrapiñada
+@ dulce
+fotos: 101
+- 1 vaso de almendras
+- 1/2 de azúcar
+- 1/4 de agua
+
+=== Masa bomba (para 35 bombas medianas)
+@ dulce
+fotos: 102,103
+Colocar en una cacerola 1/4 litro de agua, agregar 80 g de manteca cortada en trozos y una pizca de sal.
+Llevar a fuego fuerte que rompa el hervor y la manteca esté fundida.
+Añadir 150 g de harina de golpe y revolver rápido con cuchara de madera.
+Cocinar la pasta a fuego lento durante 8 min, hasta que la masa se desprenda de las paredes de la cacerola. Dejar entibiar e incorporar 4 huevos de a uno por vez, batiendo muy bien con la cuchara de madera.
+Lo obtenido es liso y bien unido.
+Llenar con la pasta una manga con boquilla lisa de 1 cm de diámetro. Hacer copetes de igual tamaño y dejar 2 cm entre c/u de separación.
+Cocinar en horno caliente 15 min y luego a temp. moderada otros 15 min. Apagar el horno y dejar reposar unos minutos. Retirar y dejar enfriar sobre una rejilla.
+Conservar en latas o envases con papel manteca. No abrir el horno durante su cocción.
+# Rellenos
+Preparar 1/2 litro de salsa blanca y antes de retirar del fuego agregarle 150 g de queso gruyere fundido cortado en dados y 2 cucharadas de sem. de kümmel. Rellenar las bombas y decorar con salchichas.
+
+=== Budín de fruta seca confitada (2 budines finos)
+@ dulce
+fotos: 104
+- 250 g de harina
+- 125 g de azúcar
+- 2 huevos
+- 125 g de manteca
+- 1 copa de oporto
+- 1/2 cucharadita de polvo de hornear
+- 1 pizca de canela
+- Fruta seca y confitada a gusto
+- 1 pizca de sal
+Unir todos los ingredientes. Mezclar, poner en budinera y cocinar en horno precalentado moderado durante 45 min.
+
+=== Bizcochuelo de chocolate (con crema)
+@ dulce
+fotos: 105
+- 1 pote de crema
+- 2 potes de azúcar
+- 4 huevos
+- Esencia de vainilla
+(Batir con batidora.)
+Agregar:
+- 3 potes de harina leudante, o 2 1/2 y 1/2 de cacao amargo si se quiere de chocolate
+
+=== Scons
+@ dulce
+fotos: 106
+- 500 g de harina
+- 4 cditas. de polvo de hornear
+- 200 g de manteca
+- 2 huevos
+- 8 cdas. de azúcar
+- Ralladura de 1 limón
+- Leche cantidad nec.
+Mezclar todo y estirar la masa de 2 cm y cortar con cortante. Poner en placa enmantecada y pintar con huevo. Hornear (moderado a fuerte) 30 min.
+
+=== Torta de limón (mamá de Adri Derderian)
+@ dulce
+fotos: 107
+50 x 35 asadera chata. Horno bajo.
+- 300 g azúcar
+- 240 g manteca
+- 2 huevos
+(Batir.)
+- 600 g harina leudante
+- Ralladura y jugo de 1 limón
+- 1 yogur natural
+# Cobertura
+- 3 tazas azúcar imp.
+- 2 cucharadas de jugo de limón
+- 3 cucharadas de agua
+- Ralladura de 1 limón
+Batir la manteca, azúcar y huevos, luego agregar el resto a mano.
+La cobertura se pone después de cocido.
+
+=== Masitas de coco
+@ dulce
+fotos: 108,109
+# Masa
+- 100 g de manteca
+- 200 g de harina
+- 1 cdita. de polvo de hornear
+- 2 yemas
+- 50 g de azúcar
+- 1 cdita. de extracto de vainilla
+- Ralladura de 1 naranja
+(Dejar reposar en la heladera 30 min.)
+# Para el relleno
+- 100 g de manteca
+- 150 g de azúcar
+- 4 yemas
+(Batir.)
+- 200 g de coco rallado
+- 4 claras
+- Vainilla a gusto
+- Ralladura de naranja
+- Azúcar impalpable cant. nec.
+Batir la manteca con el azúcar, agregar las yemas y la esencia, la ralladura, agregar el coco rallado y reservar. Batir las claras a punto nieve y añadirlas a la preparación del coco con movimientos envolventes.
+Enmantecar un molde de 25 x 30 y forrarlo con la masa descansada. Pinchar la masa y verter sobre esta la crema de coco.
+Llevar a horno moderado los primeros 10 min en la parte inferior y luego en la media, hasta que se dore.
+Cortar en rectángulos y espolvorear con azúcar imp.
+
+=== Torta mousse de chocolate (muy rica)
+@ dulce
+fotos: 110,111
+Una receta básica de brownies agregándole 1/4 taza de cacao semiamargo y un chorrito de vainilla.
+# Mousse de chocolate
+- 200 g de manteca (150)
+- 200 g de azúcar (150)
+- 6 huevos (4)
+- 1 tableta de chocolate 150 g
+- 1 pote de crema de leche
+Derretir la manteca con el chocolate. Batir las yemas con el azúcar hasta llegar a punto letra.
+Agregarle el chocolate con la manteca y revolver bien. Batir las claras a punto nieve y agregarle a la preparación anterior (suavemente).
+Por último añadir la crema batida espesa.
+
+=== Crema pastelera o pâtisserie
+@ dulce
+fotos: 112
+- 500 cc de leche
+- 1 chaucha de vainilla
+- 4 yemas
+- 100 g de azúcar
+- 30 g de harina
+Hervir la leche con la vainilla. Combinar las yemas y el azúcar en un bol, incorporar la harina y la leche hervida.
+Llevar a fuego mínimo. Revolver continuamente hasta que espese y comience a hervir. Pasar por colador chino y enfriar.
+Para que no quede una capa en la superficie, espolvorear con azúcar imp. o manteca.
+
+=== Crema de manteca
+@ dulce
+fotos: 113
+(1 2 3)
+- 1 parte de claras
+- 2 partes de azúcar
+- 3 partes de manteca
+Batir mucho.
+
+=== Torta bombón de chocolate
+@ dulce
+fotos: 114
+Tortera de 30 cm.
+# Masa
+- 7 huevos
+- 7 cucharadas de azúcar
+- 150 g de chocolate
+- 1 pocillo de café
+- 150 g de nueces o almendras procesadas
+- 300 g de dulce de leche
+- 250 cc de crema chantilly
+# Cobertura de chocolate
+- 150 g de chocolate cobertura semi.
+- 1 pocillo de café
+- 50 g de manteca
+Disolver el chocolate y el café a baño María (dejar enfriar).
+Batir las yemas, azúcar a punto cinta, incorporar el chocolate, las nueces procesadas y por último en forma envolvente las claras a nieve. Hornear 25 minutos, horno moderado.
+Una vez fría cubrir con la crema y el dulce de leche y luego cubrir con el chocolate.
+
+=== Torta de higos
+@ dulce
+fotos: 115,116
+- 6 claras
+- 280 de azúcar imp.
+- 280 de nueces picadas
+- 250 de higos picados
+# Para la cobertura
+- 6 yemas
+- 180 de azúcar imp.
+- 180 de manteca blanda
+- 4 barritas de chocolate
+- 4 cdas. de leche
+Batir las claras con una pizca de sal y cuando está a punto nieve incorporar el azúcar imp. hasta lograr dureza. Agregar las nueces y el higo picado (pasado por harina).
+Llevar a horno suave 60' y apagar, dejar secar dentro.
+Colocar en un molde enmantecado y enharinado.
+# Para la cobertura
+Batir las yemas con el azúcar imp. Batir bien a punto blanco la manteca y luego incorporar el chocolate derretido con la leche. Mezclar todo y cubrir la torta.
+
+=== Pastel de manzana
+@ dulce
+fotos: 117
+# Masa
+- 240 g de harina
+- 2 cditas. de polvo de hornear
+- 125 g de manteca
+- 100 g de azúcar
+- 2 yemas
+- 1 huevo
+- Ralladura de 1/2 limón
+# Compota
+- 1 kg de manzana
+- 1/2 o 100 g de azúcar
+- Jugo de 1/2 limón
+(Cocción 10 min.)
+# Merengue
+2 claras con 8 cucharadas de azúcar.
+
+=== Torta o pastel de chocolate
+@ dulce
+fotos: 118,119
+- 250 g de manteca
+- 250 g de chocolate negro
+- 2 cucharadas de café soluble
+- 150 g de harina de fuerza
+- 150 g de harina
+- 1/2 taza (60 g) de cacao en polvo
+- 1/2 cucharada de bicarbonato sódico
+- 550 g de azúcar
+- 4 huevos
+- 2 cucharadas de aceite
+- 1/2 taza (125 ml) de suero de leche o crema
+# Glaseado
+- 250 g de chocolate de buena calidad
+- 1/2 taza (125 ml) de crema
+- 2/3 taza (160 g) de azúcar imp.
+Para un molde de 22 cm. Horno 160 °C.
+Disuelva el chocolate con la manteca y el café con 185 ml de agua caliente.
+Tamizar las dos harinas, el cacao, el bicarbonato, incorporar el azúcar y hacer un hueco. Agregar la mezcla con los huevos, el aceite y la crema y remover lentamente, añadir el chocolate y unir todo.
+- Cocinar durante 1 hora 40 minutos.
+- Para preparar el glaseado fundir todos los ingredientes a fuego lento.
+- Llevarlo a ebullición y luego a fuego lento 4 o 5 minutos.
+- Dejar entibiar y pasar el pastel a una rejilla y luego verter el glaseado sobre el pastel.
+Decorar.
+
+=== Shamaly
+@ dulce
+fotos: 120
+- 3 yogur natural
+- 1 kilo de azúcar
+- 1 1/2 paquete de sémola (Manera)
+- 2 cucharaditas de Royal
+- 1/2 cucharadita de bicarbonato
+- 3 piedritas de mástica en polvo
+Batir el yogur, poner 2 vasos de azúcar (Royal, bicarbonato y mástica), mezclar e incorporar la sémola y agregar el yogur.
+Enmantecar molde. Cuando está a media cocción sacar y cortar.
+Almíbar con clavo de olor.
+
+=== Tarta de manzana (Rosalba)
+@ dulce
+fotos: 121
+- 230 g de manteca
+- 330 g de harina
+- 1 pizca de sal
+- 8 cdas. de agua fría
+(Heladera.)
+Amasar poco.
+- 1 kg de manzana verde
+- El jugo y cáscara de 1 limón
+- 3 cdas. de azúcar o más
+- 3 cditas. de fécula de maíz o más
+- Esencia de vainilla
+- Canela
+- Jengibre
+Pintar con mermelada de damasco y decorar con glasé.
+
+=== Budín de limón o naranja
+@ dulce
+fotos: 122
+- 400 g de harina
+- 100 g de fécula de maíz
+- 4 cucharaditas de polvo de hornear
+- 6 yemas
+- 300 g de azúcar
+- 400 cc de crema de leche
+- Esencia de vainilla
+- Ralladura de limón y jugo de 2 limones o naranjas
+- 6 claras
+- Mezclar los ingredientes secos y tamizarlos.
+- Mezclar las yemas con azúcar, la crema, esencia, ralladura y jugo.
+- Batir con batidora sin espesar demasiado.
+- Agregar los secos.
+- Por último las claras batidas.
+Llevar a horno moderado 40 o 50 min.
+Es muy rico con almíbar de naranja.
+
+=== Cheesecake
+@ dulce
+fotos: 123,124
+# Masa
+- 100 g azúcar imp.
+- 100 g harina
+- 100 g manteca
+# Relleno
+- 1 kg de Mendicrim (queso crema)
+- Jugo de 2 limones
+- 6 huevos
+- 200 g de azúcar
+- 300 g de crema
+- 80 g de harina
+- 1 cucharada de esencia de vainilla
+# Cubierta (lemon curd)
+- 2 limones grandes (jugo)
+- 100 g de manteca
+- 200 g de azúcar imp.
+- 2 huevos
+- Un poco de gelatina
+# Preparación
+- Hacer la masa con la punta de los dedos y extender sobre molde de 28 cm.
+- Batir los huevos con el azúcar a punto letra, incorporar el jugo del limón y esencia.
+- Por otro lado mezclar el queso con la crema y la harina e incorporar el batido de los huevos en forma envolvente.
+- Sobre la masa pintar con claras de huevo y espolvorear con galletitas de agua molidas.
+- Incorporarle toda la mezcla de queso y hornear (moderado) 30 minutos.
+Cubrir con el lemon curd y decorar.
+
+=== Budín de manzana
+@ dulce
+fotos: 125
+- 3 huevos
+- 12 cucharadas de azúcar
+- 14 cucharadas de harina
+- 12 cucharadas de aceite
+- Vainilla
+- Ralladura de 1 naranja
+- 3 manzanas en cubitos
+- Leche un poco
+- Royal 3 o 4 cucharaditas
+
+=== Mantecados con pasas
+@ dulce
+fotos: 126
+- 200 g de manteca blanda
+- 250 g de azúcar común
+- 4 yemas
+- 4 claras a nieve
+- 300 g de harina leudante
+- 1 cucharadita de esencia de vainilla
+- (Pasas de uva maceradas con coñac)
+- Batir la manteca con el azúcar punto crema.
+- Incorporar de a una las yemas y seguir batiendo.
+- Incorporar la harina.
+- Luego en forma envolvente incorporar las pasas.
+- Por último las claras batidas.
+- Enmantecar y enharinar el molde y hornear 25 o 30 m, horno moderado.
+
+=== Tartaletas de coco
+@ dulce
+fotos: 127
+# Masa de tarta dulce
+- 300 g de harina
+- 200 g de manteca
+- 100 g de azúcar imp.
+- 1 huevo
+# Relleno
+- 70 g de manteca
+- 4 cucharadas azúcar
+(Derretir.)
+- 1 cucharada de vainilla líquida
+- 2 huevos
+- 120 g de coco rallado
+(Batir bien.)
+Mezclar todo y colocar en tartaletas. Ya frías untar con mermelada reducida.
+
+=== Mousse de limón (para lemon pie)
+@ dulce
+fotos: 128
+- 3 huevos
+- 3 yemas
+- 8 cucharadas de azúcar
+- Ralladura de 2 limones
+- 125 cc de jugo de limón
+- 80 g de manteca o menos
+- 250 cc de crema de leche (semibatida)
+- 1 copita de licor de limón
+- Batir los huevos con las yemas y el azúcar, la ralladura y el jugo de limón.
+- Luego incorporar la manteca semiderretida y poner todo a baño María. Cuando esté espeso sacar y dejar enfriar. Incorporar la crema semibatida y la copita de licor de limón.
+
+=== Triángulos de café con nueces
+@ dulce
+fotos: 129
+# Base
+- 250 g harina común
+- 60 g azúcar imp.
+- 1/2 cdita. sal
+- 180 g manteca o margarina fría
+# Relleno
+- 2 huevos
+- 105 g azúcar negra
+- 125 g nueces
+- 125 g miel
+- 60 g manteca o margarina derretida
+- 2 cdas. de crema de leche
+- 1 cdas. de café instantáneo
+- 1 cdita. extracto de vainilla
+
+=== Torta de naranja
+@ dulce
+fotos: 130
+- 10 cucharadas de azúcar
+- 3 huevos
+- 10 cucharadas de aceite
+Batir.
+- Cáscara de 1 naranja
+- Vainilla
+- 10 cucharadas de harina común
+- 10 cucharadas de leche
+- 5 cucharaditas de Royal
+# Almíbar
+- 3 naranjas
+- Un vaso de azúcar
+
+=== Cheesecake frío
+@ dulce
+fotos: 131
+# Base
+- 250 g de galletitas
+- 90 g de manteca
+# Relleno
+- 500 g de queso crema
+- 1/3 taza de jugo de limón
+- 1/2 taza de azúcar
+- 1 1/4 taza de crema batida
+
+=== Cuadraditos de coco y dulce de leche
+@ dulce
+fotos: 132
+# Masa
+- 300 g de harina
+- 100 g de azúcar
+- 200 g de manteca
+- 2 huevos
+# Relleno
+- 500 g de dulce de leche (pastelero)
+- 400 g de azúcar
+- 200 g coco rallado
+- 2 huevos
+- 1 cdita. de esencia de vainilla
+
+=== Galatabúreko (Anyel)
+@ dulce
+fotos: 133
+1 kg de masa filo para molde de 40 cm. 300 g de manteca.
+# Relleno
+Calentar 1 l de leche. 6 huevos, 1 taza de azúcar, 1 taza de sémola Manera o Morixe.
+Mezclar los ingredientes del relleno y agregarle de a poco la leche caliente.
+Poner en fuego mínimo revolviendo constantemente hasta que espese. 1/2 hora de cocción.
+
+=== Halvá
+@ dulce
+fotos: 134
+- 250 g sémola Manera
+- 175 g manteca
+(Tostar.)
+- 3/4 l de leche
+- 1 cucharada de miel
+- 250 g azúcar
+- Canela y clavo
+(Hervir.)
+- 1 taza de almendras peladas
+
+=== Marmolado (María Rosa) – un budín grande
+@ dulce
+fotos: 135
+# Vainilla
+- 1 crema chica
+- 2 potes de crema de harina leudante
+- 1 pote de azúcar
+- 2 huevos
+- Vainilla
+# Chocolate
+- 1 crema chica
+- 1 pote de harina leud.
+- 1 pote de cacao en polvo
+- 1 cucharadita de Royal
+- 1 pote de azúcar
+- 2 huevos
+
+=== Masitas Diana
+@ dulce
+fotos: 136
+- 120 g manteca
+- 240 g harina
+- 1/2 taza nueces
+- 1/2 taza de azúcar
+- 1 huevo
+- Esencia de vainilla
+- Canela y clavo
+
+=== Mousse de chocolate blanco
+@ dulce
+fotos: 137
+- 250 g chocolate con 100 g manteca
+- 4 yemas con 150 g de azúcar, batir
+- Crema 250 g
+- 4 claras con la mitad del azúcar
+- 30 cc kirsch
+- 10 g gelatina
+
+=== Brownies light
+@ dulce
+fotos: 138
+- 50 g manteca light
+- Yogur descremado de vainilla
+- 100 g de azúcar morena
+- 1 yema
+(Mezclar, agregar.)
+- 4 claras batidas a nieve
+# Secos
+- 50 g cacao amargo
+- 100 g harina leudante
+(Cernir.)
+Incorporar todo a la preparación. Molde con rocío vegetal o papel.
+- Gelatina 1 sobre
+- Azúcar imp. 2 cdas.
+- Cacao amargo 2 cdas.
+- Ron 1
+
+=== Kete (tía Ana) – 60 unidades
+@ dulce
+fotos: 139
+- 1 kg harina
+- 150 g azúcar
+- 150 g manteca + 50 más
+- 50 levadura o menos
+- 1/2 litro de leche
+- Sev cntig
+- Mahleb 2 cucharaditas
+- Mástica 1/2 cucharadita
+# Joris
+- 400 g manteca
+- 600 g harina
+- 240 g azúcar
+
+=== Lejma
+@ dulce
+fotos: 140
+- 1/2 kg de harina
+- 25 g de levadura
+- 3/4 kg de azúcar
+- 1/2 taza de agua
+- 3/4 l de aceite
+(Almíbar.)
+
+=== Biscotti
+@ dulce
+fotos: 140
+- 300 g de harina leudante o (4.000) y 3 cditas. polvo de hornear
+- 140 g de almendras
+- 50 g de manteca
+- 2 huevos grandes
+- Pizca de sal
+- 200 g de azúcar
+Precalentar 180 °C.
+
+=== Torta de miel
+@ dulce
+fotos: 141
+- 100 g manteca
+- 100 g azúcar
+- 2 huevos
+- Harina común 400 g
+- 1 cda. polvo de hornear
+---
+- 100 g manteca
+- 100 g azúcar
+- 2 cdas. soperas de miel
+- 2 cdas. de leche
+- 100 g de nueces
+Enmantecar y enharinar.
+En una cacerola colocar (lo de la segunda columna) y en caliente colocar sobre la base anterior y hornear.
+
+=== Budín de dátiles
+@ dulce
+fotos: 142
+- 600 g de dátiles
+- 750 g de agua
+(Hervir.)
+Pasarlo por minipimer.
+- 300 g de manteca pomada
+- 450 de azúcar
+- Extracto de vainilla
+(Batir a blanco.)
+Incorporar 6 huevos.
+Tamizar:
+- 550 g de harina leudante
+- 2 cditas. de polvo de hornear
+Incorporar dátiles al azúcar y huevo y agregarle la harina.
+Hornear y comer tibio.
+# Salsa
+Caramelo, jugo de naranja y crema.
+
+=== Torta de manzanas Choli Berretaga (muy rico)
+@ dulce
+fotos: 143
+- 200 g manteca
+- 250 g azúcar
+(Batir.)
+- Canela, nuez moscada, jengibre, esencia de vainilla
+- 4 huevos
+- 300 g de harina leudante
+- Pizca de sal
+- 1 kg de manzana con limón
+Puede ir con pasas o no.
+Agregarle harina a la manzana para que no decante.
+Molde de 26 cm. Espolvorear con azúcar común.
+Hornear 50 minutos, horno moderado.
+
+=== Torta de chocolate raro
+@ dulce
+fotos: 144
+- Leche 2 tazas
+- 120 g de manteca derretida
+- 400 g de harina
+- 4 cditas. polvo de hornear
+- 400 g de azúcar
+- 8 cucharadas cacao amargo muy amargo
+Tamizar.
+Agregar la leche y manteca.
+- 1 taza azúcar negra
+- 8 cucharadas de cacao amargo
+Espolvorear encima de la preparación anterior.
+Luego volcar agua hirviendo sobre la preparación anterior y todo al horno.
+
+=== Budín de amapola (una budinera larga)
+@ dulce
+fotos: 145
+- Manteca 100 g
+- Azúcar 70 g
+(Batir a blanco.)
+- Limón y cáscara rayadura
+- Harina 70 g
+- Amapola 140 g
+(Mezclar.)
+4 yemas, agregar a manteca.
+4 claras, 70 g de azúcar, a nieve, e incorporar.
+Chorrito de coñac.
+Batir siempre a mano, envolvente.
+Horno moderado.
+
+=== Budín de mandarina
+@ dulce
+fotos: 146
+- 2 mandarinas enteras sin semillas
+- 1 1/2 taza azúcar
+- 2 harina leudante
+- 3/4 taza de aceite
+- 3 o 2 huevos
+
+=== Budín de zanahoria
+@ dulce
+fotos: 146
+- 4 huevos
+- 3/4 taza de aceite
+- 300 g azúcar
+- 260 de harina
+- 2 zanahorias grandes (340 g)
+- 1 1/2 cucharadita de Royal
+- 1 cucharadita de bicarbonato
+- 1 chorrito de vainilla
+- 1 cucharadita de canela
+Horno 180° 20 a 25'.
+
+=== Budincito de duraznos (Lusiné)
+@ dulce
+fotos: 147
+- 75 g manteca
+- 100 g azúcar
+- 2 huevos
+- 80 g harina
+- 1 1/2 cditas. Royal
+- 1/2 lata de duraznos (o cualquier fruta)
+30 min horno moderado.
+
+=== Medialunas de la tía Mary
+@ dulce
+fotos: 148
+- 1/2 kg harina
+- Separo 1/4 de ese 1/2 y amaso junto con 150 g de manteca. Hago un bollo.
+- Los 3/4 sobrantes de harina amaso con 50 g de levadura, 1 vaso de leche, 2 huevos, 75 g de azúcar y 1 pizca de sal.
+- Abro c/palote los 3/4 y le meto el 1/4 adentro y hago 1 paquete: (1) paquete, (2) doblez, (3) doblez en tres, (4) ídem (2).
+- Dejar descansar 1/2 día en heladera.
+- Luego sacar y que pueda atemperar ambiente.
+- Abrir la masa y cortar diagonales.
+- Hacer medialunas y dejar descansar un rato.
+- Horno fuerte/moderado 7 min.
+- Cubrir con almíbar.
+
+=== Torta húngara de manzana (utilísima)
+@ dulce
+fotos: 149,150
+- Compota seca de manzana verde (1 1/2) en cubos con azúcar 1 taza (microondas).
+- Con el jugo de la manzana agregar gelatina sin sabor.
+# Crema pastelera
+- 3 huevos, 150 de azúcar
+- 6 cucharadas de almidón (3) y harina (3)
+Mezclar. Agregarle la leche hervida (1 litro) y seguir en el fuego hasta que quede la pastelera.
+- Bizcochuelo de vainilla cortado en tres
+Pastelera: agregarle las manzanas, mezclar, verter la gelatina de a poco y agregar la crema chantilly 500 g.
+- Leche 1 litro
+- Manzanas 1 1/2
+
+=== Galletitas de chocolate para chocotorta
+@ dulce
+fotos: 150
+- 200 g de manteca
+- 200 g azúcar
+(Batir.)
+- 6 huevos (agregar)
+Chocolate semiamargo 400 g fundido, agregarle a la preparación. Seguir batiendo. Pizca de sal.
+- 400 g harina leudante
+- Cacao amargo 60 g
+Tamizada las dos cosas.
+Incorporar todo y mezclar. Ponerle grageas de chocolate. Poner en molde y hornear.
+
+=== Macarons
+@ dulce
+fotos: 151
+Merengue italiano. Harina de almendras con azúcar impalpable.
+12 a 15 minutos de horno.
+- Harina de almendras 125 g
+- Azúcar impalpable 225 g
+- Claras 3
+- Azúcar 40 g
+- Colorante
+# Relleno
+- Chocolate blanco 150 g
+- Crema de leche 150 g
+- Colorante
+
+=== Muhammara
+@ dulce
+fotos: 152
+- 2 morrones
+- 1/2 taza oliva
+- 1 cda. ají molido picante
+- 1 cda. limón
+- 1/2 cdita. azúcar
+- 2 o 3 cdas. nueces picadas
+- Sal
+Si sale muy líquido, 1 cda. de pan rallado.
+Incorporar por último las nueces.
+
+=== Budín navideño
+@ dulce
+fotos: 153,154
+- 1 taza de aceite
+- 1 1/2 taza de azúcar morena
+- 4 huevos
+- 1 taza de yogur natural
+- 2 tazas de harina
+- 1 cdita. canela
+- 1 cdita. clavo de olor molido
+- 1 cdita. nuez moscada
+- 2 cditas. polvo de hornear
+- 1 cdita. bicarbonato
+- 3 tazas de frutas maceradas
+- 1/2 taza de nueces picadas
+- 1/2 taza de almendras picadas
+Dejar escurrir las frutas y conservar el líquido.
+En un bowl mezclar los secos.
+En otro bowl batir azúcar, aceite, huevos y yogur hasta integrar. Agregar los ingredientes secos y batir (poco).
+Incorporar los frutos escurridos, las nueces y almendras con una espátula.
+Engrasar los moldes con manteca y harina.
+Colocar la mezcla y decorar con nueces.
+Hornear a 180° 1 hora.
+Recién salida del horno verter el líquido del macerado. Cuando esté fría espolvorear con azúcar impalpable.

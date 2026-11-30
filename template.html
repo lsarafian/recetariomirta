@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recetario Mirtinki</title>
+<meta name="description" content="Digitalización del recetario de Mirta: recetas saladas y dulces, con la foto de cada página original.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500&family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:hsl(28 45% 96%);--fg:hsl(213 60% 15%);--card:hsl(26 50% 93%);
+  --primary:hsl(12 68% 45%);--muted:hsl(22 45% 88%);--muted-fg:hsl(213 30% 32%);
+  --border:hsl(18 30% 72%);--accent:hsl(208 55% 38%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:7.5rem}
+body{background:var(--bg);color:var(--fg);font-family:'Manrope',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.display{font-family:'Space Grotesk',system-ui,sans-serif}
+.serif{font-family:'Playfair Display',Georgia,serif}
+.skip{position:fixed;left:.75rem;top:.75rem;z-index:60;transform:translateY(-5rem);border:1px solid var(--fg);background:var(--bg);padding:.5rem 1rem;font:500 .8rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.08em;text-decoration:none}
+.skip:focus{transform:none}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.nav-in{max-width:72rem;margin:0 auto;padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.brand{font:700 .9rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.12em;text-decoration:none;margin-right:auto}
+.brand span{color:var(--primary)}
+.tabs{display:flex;border:1px solid var(--fg)}
+.tab{appearance:none;border:0;background:transparent;color:var(--fg);font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.1em;padding:.5rem .65rem;cursor:pointer;min-height:2.5rem}
+@media (min-width:760px){.tab{font-size:.78rem;padding:.55rem .9rem;letter-spacing:.12em}}
+.tab+.tab{border-left:1px solid var(--fg)}
+.tab[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.search{flex:1 1 100%;display:flex;align-items:center;border:1px solid var(--border);background:#fffdf9}
+.search input{flex:1;border:0;background:transparent;padding:.5rem .8rem;font:500 1rem 'Manrope';color:var(--fg);min-width:0}
+.search input:focus{outline:none}
+.search:focus-within{border-color:var(--fg)}
+.search .count{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.1em;color:var(--muted-fg);padding:0 .8rem;white-space:nowrap}
+@media (min-width:760px){.search{flex:0 1 22rem}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--border);padding:4rem 1rem 3.25rem;text-align:center}
+.band{height:12px;background:url(assets/pattern.jpg) repeat-x;background-size:auto 100%;opacity:.9}
+.hero .band{position:absolute;left:0;right:0;top:1.5rem}
+.hero h1{font:700 clamp(2.6rem,11vw,6rem)/.95 'Space Grotesk';letter-spacing:.01em;text-transform:uppercase}
+.hero h1 em{display:block;font:italic 500 clamp(1.4rem,5vw,2.4rem)/1.2 'Playfair Display';text-transform:none;color:var(--primary);margin-bottom:.6rem;letter-spacing:0}
+.hero p{max-width:36rem;margin:1.4rem auto 0;color:color-mix(in srgb,var(--fg) 80%,transparent);font-size:1.05rem}
+.hero .meta{margin-top:1.6rem;display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap}
+.pill{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.14em;border:1px solid var(--fg);padding:.45rem .8rem;text-decoration:none;background:transparent}
+a.pill:hover{background:var(--fg);color:var(--bg)}
+
+main{max-width:72rem;margin:0 auto;padding:0 1rem 5rem}
+
+/* Index */
+.section-head{display:flex;align-items:baseline;gap:1rem;border-bottom:2px solid var(--fg);padding:3rem 0 .7rem;margin-bottom:1.2rem}
+.section-head h2{font:700 clamp(1.8rem,6vw,2.8rem)/1 'Space Grotesk';text-transform:uppercase;letter-spacing:.04em}
+.section-head .n{font:500 .75rem 'Space Grotesk';letter-spacing:.14em;text-transform:uppercase;color:var(--muted-fg);margin-left:auto}
+.toc{list-style:none;columns:1;column-gap:2.5rem;margin-bottom:2.5rem}
+@media (min-width:640px){.toc{columns:2}}
+@media (min-width:980px){.toc{columns:3}}
+.toc li{break-inside:avoid;border-bottom:1px dotted var(--border)}
+.toc a{display:flex;gap:.7rem;padding:.45rem 0;text-decoration:none;font-size:.97rem}
+.toc a:hover .t{color:var(--primary)}
+.toc .num{font:500 .72rem/1.9 'Space Grotesk';color:var(--muted-fg);min-width:2rem}
+
+/* Recipe */
+.recipe{border-top:1px solid var(--border);padding:2.4rem 0 1.4rem;display:grid;gap:1.6rem}
+.recipe header .num{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.16em;color:var(--primary)}
+.recipe h3{font:600 clamp(1.6rem,5vw,2.2rem)/1.15 'Playfair Display';margin:.3rem 0 0}
+.body{max-width:42rem}
+.body h4{font:600 .78rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.14em;margin:1.3rem 0 .5rem;color:var(--accent)}
+.body h4:first-child{margin-top:0}
+.body ul{list-style:none;margin:.3rem 0 .9rem}
+.body li{position:relative;padding:.28rem 0 .28rem 1.2rem;border-bottom:1px solid color-mix(in srgb,var(--border) 45%,transparent)}
+.body li::before{content:"";position:absolute;left:0;top:.95rem;width:.45rem;height:.45rem;background:var(--primary)}
+.body p{margin:.45rem 0}
+.body hr{border:0;border-top:1px dashed var(--border);margin:1rem 0}
+.orig{border:1px solid var(--border);background:var(--card);padding:.8rem}
+.orig figcaption{font:500 .7rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.14em;color:var(--muted-fg);margin-bottom:.6rem;display:flex;justify-content:space-between;gap:1rem}
+.photos{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.photos a{display:block;border:1px solid var(--fg);background:#fff;line-height:0}
+.photos img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover}
+.photos a:focus-visible,.tab:focus-visible,.toc a:focus-visible,.pill:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.top{display:inline-block;margin-top:.9rem;font:500 .7rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.14em;color:var(--muted-fg)}
+.empty{padding:3rem 0;text-align:center;color:var(--muted-fg)}
+[hidden]{display:none!important}
+
+/* Lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
+dialog::backdrop{background:hsl(213 60% 8% / .92)}
+dialog .wrap{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:3.5rem .5rem .5rem}
+dialog img{max-width:100%;max-height:100%;object-fit:contain;background:#fff}
+dialog button{position:fixed;top:.7rem;right:.7rem;font:600 .78rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.12em;background:var(--bg);color:var(--fg);border:1px solid var(--fg);padding:.6rem 1rem;cursor:pointer}
+
+footer{border-top:1px solid var(--border);padding:2.5rem 1rem 3rem;text-align:center}
+footer p{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.14em;color:var(--muted-fg);margin-top:1.2rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#recetas">Saltar al recetario</a>
+<nav aria-label="Navegación">
+  <div class="nav-in">
+    <a class="brand" href="#top">Recetario <span>Mirtinki</span></a>
+    <div class="tabs" role="group" aria-label="Sección">
+      <button class="tab" data-s="todo" aria-pressed="true">Todo</button>
+      <button class="tab" data-s="salado" aria-pressed="false">Salado</button>
+      <button class="tab" data-s="dulce" aria-pressed="false">Dulce</button>
+    </div>
+    <label class="search">
+      <input id="q" type="search" placeholder="Buscar receta o ingrediente…" autocomplete="off" aria-label="Buscar receta o ingrediente">
+      <span class="count" id="count" aria-live="polite"></span>
+    </label>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="band" aria-hidden="true"></div>
+  <h1><em>El cuaderno de mamá</em>Recetario Mirtinki</h1>
+  <p>La digitalización, página por página, del cuaderno de recetas de Mirta. Cada receta está transcrita tal como fue escrita, y debajo está la foto de la página original.</p>
+  <div class="meta">
+    <a class="pill" href="#salado">Salado · <span id="nS"></span></a>
+    <a class="pill" href="#dulce">Dulce · <span id="nD"></span></a>
+  </div>
+</header>
+
+<main id="recetas"></main>
+
+<footer>
+  <div class="band" aria-hidden="true"></div>
+  <p>Recetario Mirtinki · transcrito del cuaderno original</p>
+</footer>
+
+<dialog id="lb" aria-label="Foto de la página original">
+  <button id="lbClose" type="button">Cerrar ✕</button>
+  <div class="wrap"><img id="lbImg" alt=""></div>
+</dialog>
+
+<script>
+const RECETAS = /*__DATA__*/;
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad = n => String(n).padStart(3,'0');
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const SECS = [{id:'salado',name:'Salado'},{id:'dulce',name:'Dulce'}];
+RECETAS.forEach((r,i)=>{ r.id='r'+(i+1); r.n=i+1; r.text=norm(r.titulo+' '+r.bloques.map(b=>b.v||'').join(' ')); });
+
+function bodyHTML(r){
+  let h='', list=false;
+  for(const b of r.bloques){
+    if(b.t==='li'){ if(!list){h+='<ul>';list=true;} h+='<li>'+esc(b.v)+'</li>'; continue; }
+    if(list){h+='</ul>';list=false;}
+    if(b.t==='h') h+='<h4>'+esc(b.v)+'</h4>';
+    else if(b.t==='hr') h+='<hr>';
+    else h+='<p>'+esc(b.v)+'</p>';
+  }
+  if(list) h+='</ul>';
+  return h;
+}
+function render(){
+  const main=document.getElementById('recetas'); let html='';
+  for(const s of SECS){
+    const rs=RECETAS.filter(r=>r.seccion===s.id);
+    document.getElementById(s.id==='salado'?'nS':'nD').textContent=rs.length+' recetas';
+    html+=`<section class="sec" data-sec="${s.id}" id="${s.id}" aria-labelledby="h-${s.id}">
+      <div class="section-head"><h2 id="h-${s.id}">${s.name}</h2><span class="n">${rs.length} recetas</span></div>
+      <ol class="toc">${rs.map(r=>`<li data-r="${r.id}"><a href="#${r.id}"><span class="num">${String(r.n).padStart(2,'0')}</span><span class="t">${esc(r.titulo)}</span></a></li>`).join('')}</ol>
+      ${rs.map(r=>`<article class="recipe" id="${r.id}" data-r="${r.id}">
+        <header><div class="num">Receta ${r.n} · ${s.name}</div><h3>${esc(r.titulo)}</h3></header>
+        <div class="body">${bodyHTML(r)}</div>
+        <figure class="orig"><figcaption><span>Página original${r.fotos.length>1?'s':''}</span><span>Foto ${r.fotos.join(', ')}</span></figcaption>
+          <div class="photos">${r.fotos.map((f,k)=>`<a href="img/${pad(f)}.jpg" data-lb><img loading="lazy" decoding="async" src="img/${pad(f)}.jpg" alt="Página original de ${esc(r.titulo)}${r.fotos.length>1?' ('+(k+1)+' de '+r.fotos.length+')':''}" width="1050" height="1400"></a>`).join('')}</div>
+        </figure>
+        <a class="top" href="#${s.id}">↑ Volver al índice de ${s.name.toLowerCase()}</a>
+      </article>`).join('')}
+    </section>`;
+  }
+  html+='<p class="empty" id="empty" hidden>No hay recetas que coincidan con la búsqueda.</p>';
+  main.innerHTML=html;
+}
+let sec='todo';
+function filter(){
+  const q=norm(document.getElementById('q').value.trim()); let shown=0;
+  for(const r of RECETAS){
+    const ok=(sec==='todo'||r.seccion===sec)&&(!q||r.text.includes(q));
+    document.querySelectorAll(`[data-r="${r.id}"]`).forEach(el=>el.hidden=!ok);
+    if(ok) shown++;
+  }
+  for(const s of SECS){
+    const el=document.querySelector(`.sec[data-sec="${s.id}"]`);
+    el.hidden = (sec!=='todo'&&sec!==s.id) || !RECETAS.some(r=>r.seccion===s.id&&!document.getElementById(r.id).hidden);
+  }
+  document.getElementById('empty').hidden=shown>0;
+  document.getElementById('count').textContent=(q||sec!=='todo')?shown+' de '+RECETAS.length:RECETAS.length+' recetas';
+}
+render(); filter();
+if(location.hash){const t=document.getElementById(location.hash.slice(1)); if(t) t.scrollIntoView();}
+document.getElementById('q').addEventListener('input',filter);
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
+  sec=b.dataset.s; document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  filter(); const t=document.getElementById(sec==='todo'?'recetas':sec); if(t) t.scrollIntoView();
+}));
+const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-lb]'); if(!a||!lb.showModal) return;
+  e.preventDefault(); lbImg.src=a.getAttribute('href'); lbImg.alt=a.querySelector('img').alt; lb.showModal();
+});
+document.getElementById('lbClose').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{ if(e.target!==lbImg) lb.close(); });
+</script>
+</body>
+</html>
