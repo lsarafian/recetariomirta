@@ -515,7 +515,7 @@ tags: ensaladas,sintrigo,veg
 Picar la cebolla muy finita, rehogar con el aceite. Cuando está cocido agregar el vinagre, azúcar, tomate. Agregar el jugo de un limón, jengibre y dejar cocinar más.
 
 === Kete (tía Zevart)
-@ salado
+@ dulce
 fotos: 40
 tags: armenia,pascua,panes,veg
 - 3 huevos

@@ -288,11 +288,17 @@ function syncTags(hits){
 document.addEventListener('click',e=>{
   const c=e.target.closest('.chip[data-tag]'); if(!c) return;
   const k=c.dataset.tag; selTags.has(k)?selTags.delete(k):selTags.add(k);
-  const inRecipe=!!c.closest('.rtags');
-  filter(); const r=document.getElementById('resultados'); if(inRecipe&&!r.hidden) goTo(r);
+  const fromActive=!!c.closest('#activeTags');
+  closeTags(); filter();
+  const r=document.getElementById('resultados');
+  requestAnimationFrame(()=>{ if(!r.hidden) goTo(r); else if(fromActive) goTo(document.getElementById('recetas')); });
 });
 const tb=document.getElementById('tagbtn'), tp=document.getElementById('tagpanel');
+function closeTags(){ tp.hidden=true; tb.setAttribute('aria-expanded','false'); }
 tb.addEventListener('click',()=>{const open=tp.hidden; tp.hidden=!open; tb.setAttribute('aria-expanded',open);});
+document.getElementById('q').addEventListener('focus',closeTags);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeTags(); });
+document.addEventListener('click',e=>{ if(!tp.hidden&&!e.target.closest('#tagpanel')&&!e.target.closest('#tagbtn')) closeTags(); });
 let tmr; const onType=()=>{clearTimeout(tmr);tmr=setTimeout(()=>{filter();const r=document.getElementById('resultados');if(!r.hidden)goTo(r);},180);};
 document.getElementById('q').addEventListener('input',onType);
 document.addEventListener('click',e=>{ if(e.target.id==='clear'){document.getElementById('q').value='';selTags.clear();filter();document.getElementById('recetas').scrollIntoView();} });
