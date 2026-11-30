@@ -44,7 +44,6 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color
 .search .count{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.1em;color:var(--muted-fg);padding:0 .8rem;white-space:nowrap}
 .search{flex-wrap:wrap}
 .search .f{display:flex;align-items:center;flex:1 1 12rem;min-width:0}
-.search .f+.f{border-left:1px solid var(--border)}
 .search .f span{font:600 .66rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.12em;color:var(--muted-fg);padding-left:.8rem;white-space:nowrap}
 .search .count{flex:1 1 100%;border-top:1px solid var(--border);padding:.35rem .8rem;text-align:right}
 .search .count:empty{display:none}
@@ -65,7 +64,6 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color
 .rtags .chip{font-size:.78rem;min-height:1.8rem;padding:.15rem .6rem}
 .tagnote{font-size:.78rem;color:var(--muted-fg)}
 .clear{appearance:none;border:0;background:transparent;color:var(--primary);font:600 .66rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.12em;cursor:pointer;padding:0 .3rem;margin-left:.6rem}
-@media (max-width:520px){.search .f+.f{border-left:0;border-top:1px solid var(--border)}}
 mark{background:color-mix(in srgb,var(--primary) 28%,transparent);color:inherit;padding:0 .08em}
 .results{border:1px solid var(--fg);background:var(--card);margin-top:1.6rem;padding:1rem}
 .results h2{font:700 1.1rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.06em;margin-bottom:.6rem}
@@ -147,8 +145,7 @@ footer p{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing
     </div>
     <button class="tagbtn" id="tagbtn" type="button" aria-expanded="false" aria-controls="tagpanel">Etiquetas <b id="tagn"></b></button>
     <div class="search" role="search">
-      <label class="f"><span>Nombre</span><input id="qn" type="search" placeholder="ej. budín, torta…" autocomplete="off" aria-label="Buscar por nombre de receta"></label>
-      <label class="f"><span>Ingrediente</span><input id="qi" type="search" placeholder="ej. nueces, limón" autocomplete="off" aria-label="Buscar por ingredientes, separados por coma"></label>
+      <label class="f"><span>Buscar</span><input id="q" type="search" placeholder="Receta o ingrediente: budín nueces, kefte, limón…" autocomplete="off" aria-label="Buscar por nombre de receta o ingrediente"></label>
       <div class="count" id="count" aria-live="polite"></div>
     </div>
     <div class="active-tags" id="activeTags" aria-label="Etiquetas activas"></div>
@@ -246,17 +243,17 @@ const variants=t=>{const v=new Set([t]);
   if(t.endsWith('ces')) v.add(t.slice(0,-3)+'z'); if(t.endsWith('z')) v.add(t.slice(0,-1)+'c');
   return [...v];};
 const has=(txt,t)=>variants(t).some(x=>txt.includes(x));
-const terms=v=>norm(v).split(/,|\s+y\s+/).map(x=>x.trim()).filter(Boolean);
+const STOP=new Set(['de','del','la','el','los','las','y','e','con','en','a','al','para','o','un','una']);
+const terms=v=>norm(v).split(/[\s,;]+/).map(x=>x.trim()).filter(x=>x&&!STOP.has(x));
 function filter(){
-  const qn=norm(document.getElementById('qn').value.trim()), qi=terms(document.getElementById('qi').value);
-  const searching=!!(qn||qi.length||selTags.size); const hits=[];
+  const qi=terms(document.getElementById('q').value), qv=qi.flatMap(variants);
+  const searching=!!(qi.length||selTags.size); const hits=[];
   for(const r of RECETAS){
-    const qiv=qi.flatMap(variants);
-    const ok=(sec==='todo'||r.seccion===sec)&&[...selTags].every(t=>r.tags.includes(t))&&(!qn||has(r.name,qn))&&qi.every(t=>has(r.ing,t));
+    const ok=(sec==='todo'||r.seccion===sec)&&[...selTags].every(t=>r.tags.includes(t))&&qi.every(t=>has(r.name,t)||has(r.ing,t));
     document.querySelectorAll(`[data-r="${r.id}"]`).forEach(el=>el.hidden=!ok);
     const art=document.getElementById(r.id);
-    art.querySelector('h3').innerHTML=hl(r.titulo,qn?[qn]:[]);
-    art.querySelector('.body').innerHTML=bodyHTML(r,qi.flatMap(variants));
+    art.querySelector('h3').innerHTML=hl(r.titulo,qv);
+    art.querySelector('.body').innerHTML=bodyHTML(r,qv);
     if(ok) hits.push(r);
   }
   for(const s of SECS){
@@ -267,8 +264,8 @@ function filter(){
   res.hidden=!searching||!hits.length;
   if(searching&&hits.length){
     res.innerHTML=`<h2>${hits.length} receta${hits.length>1?'s':''} encontrada${hits.length>1?'s':''}</h2>${selTags.has('sintrigo')?'<p class="tagnote">Recetas que no llevan harina de trigo. Para celíacos, usá ingredientes certificados sin TACC (polvo de hornear, chocolate, etc.).</p>':''}<ol>${hits.map(r=>{
-      const lines=qi.length?r.bloques.filter(b=>b.v&&qi.some(t=>has(norm(b.v),t))).slice(0,3):[];
-      return `<li><a href="#${r.id}"><div class="rs">${r.seccion==='salado'?'Salado':'Dulce'}</div><div class="rt">${hl(r.titulo,qn?[qn]:[])}</div>${lines.map(b=>`<div class="ri">${hl(b.v,qi.flatMap(variants))}</div>`).join('')}</a></li>`;}).join('')}</ol>`;
+      const lines=qi.length?r.bloques.filter(b=>b.v&&b.t!=='h'&&qi.some(t=>!has(r.name,t)&&has(norm(b.v),t))).slice(0,3):[];
+      return `<li><a href="#${r.id}"><div class="rs">${r.seccion==='salado'?'Salado':'Dulce'}</div><div class="rt">${hl(r.titulo,qv)}</div>${lines.map(b=>`<div class="ri">${hl(b.v,qv)}</div>`).join('')}</a></li>`;}).join('')}</ol>`;
   }
   document.getElementById('empty').hidden=hits.length>0;
   syncTags(hits); if(typeof padNav==="function") padNav();
@@ -300,9 +297,8 @@ document.addEventListener('click',e=>{
 const tb=document.getElementById('tagbtn'), tp=document.getElementById('tagpanel');
 tb.addEventListener('click',()=>{const open=tp.hidden; tp.hidden=!open; tb.setAttribute('aria-expanded',open);});
 let tmr; const onType=()=>{clearTimeout(tmr);tmr=setTimeout(()=>{filter();const r=document.getElementById('resultados');if(!r.hidden)goTo(r);},180);};
-document.getElementById('qn').addEventListener('input',onType);
-document.getElementById('qi').addEventListener('input',onType);
-document.addEventListener('click',e=>{ if(e.target.id==='clear'){document.getElementById('qn').value='';document.getElementById('qi').value='';selTags.clear();filter();document.getElementById('recetas').scrollIntoView();} });
+document.getElementById('q').addEventListener('input',onType);
+document.addEventListener('click',e=>{ if(e.target.id==='clear'){document.getElementById('q').value='';selTags.clear();filter();document.getElementById('recetas').scrollIntoView();} });
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
   sec=b.dataset.s; document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===b));
   filter(); const t=document.getElementById(sec==='todo'?'recetas':sec); if(t) t.scrollIntoView();
