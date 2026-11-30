@@ -70,7 +70,7 @@ mark{background:color-mix(in srgb,var(--primary) 28%,transparent);color:inherit;
 .results h2{font:700 1.1rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.06em;margin-bottom:.6rem}
 
 /* Hero */
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--border);padding:4rem 1rem 3.25rem;text-align:center}
+.hero{position:relative;overflow:hidden;padding:3.6rem 1rem 1.6rem;text-align:center}
 .band{height:12px;background:url(assets/pattern.jpg) repeat-x;background-size:auto 100%;opacity:.9}
 .hero .band{position:absolute;left:0;right:0;top:1.5rem}
 .hero h1{font:700 clamp(2.6rem,11vw,6rem)/.95 'Space Grotesk';letter-spacing:.01em;text-transform:uppercase}
@@ -136,9 +136,13 @@ footer p{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing
 </head>
 <body>
 <a class="skip" href="#recetas">Saltar al recetario</a>
-<nav aria-label="Navegación">
+<header class="hero" id="top">
+  <div class="band" aria-hidden="true"></div>
+  <h1><em>El cuaderno de mamá</em>Recetario Mirtinki</h1>
+</header>
+
+<nav aria-label="Filtros">
   <div class="nav-in">
-    <a class="brand" href="#top">Recetario <span>Mirtinki</span></a>
     <div class="tabs" role="group" aria-label="Sección">
       <button class="tab" data-s="todo" aria-pressed="true">Todo</button>
       <button class="tab" data-s="salado" aria-pressed="false">Salado</button>
@@ -153,16 +157,6 @@ footer p{font:500 .72rem 'Space Grotesk';text-transform:uppercase;letter-spacing
     <div class="tagpanel" id="tagpanel" hidden></div>
   </div>
 </nav>
-
-<header class="hero" id="top">
-  <div class="band" aria-hidden="true"></div>
-  <h1><em>El cuaderno de mamá</em>Recetario Mirtinki</h1>
-  <p>La digitalización, página por página, del cuaderno de recetas de Mirta. Cada receta está transcrita tal como fue escrita, y debajo está la foto de la página original.</p>
-  <div class="meta">
-    <a class="pill" href="#salado">Salado · <span id="nS"></span></a>
-    <a class="pill" href="#dulce">Dulce · <span id="nD"></span></a>
-  </div>
-</header>
 
 <main id="recetas"></main>
 
@@ -219,8 +213,7 @@ function render(){
   const main=document.getElementById('recetas'); let html='';
   for(const s of SECS){
     const rs=RECETAS.filter(r=>r.seccion===s.id);
-    document.getElementById(s.id==='salado'?'nS':'nD').textContent=rs.length+' recetas';
-    html+=`<section class="sec" data-sec="${s.id}" id="${s.id}" aria-labelledby="h-${s.id}">
+        html+=`<section class="sec" data-sec="${s.id}" id="${s.id}" aria-labelledby="h-${s.id}">
       <div class="section-head"><h2 id="h-${s.id}">${s.name}</h2><span class="n">${rs.length} recetas</span></div>
       <ol class="board">${rs.map(r=>`<li data-r="${r.id}"><a href="#${r.id}"><span class="num">${String(r.n).padStart(2,'0')}</span><span class="t">${esc(r.titulo)}</span></a></li>`).join('')}</ol>
       ${rs.map(r=>`<article class="recipe" id="${r.id}" data-r="${r.id}">
