@@ -65,14 +65,9 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color
 .tagnote{font-size:.78rem;color:var(--muted-fg)}
 .clear{appearance:none;border:0;background:transparent;color:var(--primary);font:600 .66rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.12em;cursor:pointer;padding:0 .3rem;margin-left:.6rem}
 mark{background:color-mix(in srgb,var(--primary) 28%,transparent);color:inherit;padding:0 .08em}
-.results{border:1px solid var(--fg);background:var(--card);margin-top:1.6rem;padding:1rem}
+.results{margin-top:1.6rem}
+.results .board{margin-bottom:0}
 .results h2{font:700 1.1rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.06em;margin-bottom:.6rem}
-.results ol{list-style:none;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr))}
-.results li a{display:block;text-decoration:none;background:var(--bg);border:1px solid var(--border);padding:.6rem .75rem;height:100%}
-.results li a:hover{border-color:var(--fg)}
-.results .rt{font:600 1.05rem/1.25 'Playfair Display'}
-.results .rs{font:500 .66rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.12em;color:var(--primary);margin-bottom:.15rem}
-.results .ri{font-size:.88rem;color:var(--muted-fg);margin-top:.3rem}
 
 /* Hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--border);padding:4rem 1rem 3.25rem;text-align:center}
@@ -91,13 +86,19 @@ main{max-width:72rem;margin:0 auto;padding:0 max(1rem,env(safe-area-inset-right,
 .section-head{display:flex;align-items:baseline;gap:1rem;border-bottom:2px solid var(--fg);padding:3rem 0 .7rem;margin-bottom:1.2rem}
 .section-head h2{font:700 clamp(1.8rem,6vw,2.8rem)/1 'Space Grotesk';text-transform:uppercase;letter-spacing:.04em}
 .section-head .n{font:500 .75rem 'Space Grotesk';letter-spacing:.14em;text-transform:uppercase;color:var(--muted-fg);margin-left:auto}
-.toc{list-style:none;columns:1;column-gap:2.5rem;margin-bottom:2.5rem}
-@media (min-width:640px){.toc{columns:2}}
-@media (min-width:980px){.toc{columns:3}}
-.toc li{break-inside:avoid;border-bottom:1px dotted var(--border)}
-.toc a{display:flex;gap:.7rem;padding:.45rem 0;text-decoration:none;font-size:.97rem}
-.toc a:hover .t{color:var(--primary)}
-.toc .num{font:500 .72rem/1.9 'Space Grotesk';color:var(--muted-fg);min-width:2rem}
+.board{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--fg);margin-bottom:2.5rem}
+@media (min-width:640px){.board{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (min-width:1040px){.board{grid-template-columns:repeat(7,minmax(0,1fr))}}
+.board li{aspect-ratio:1;min-width:0}
+.board a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%;padding:.55rem;text-decoration:none;overflow:hidden;background:var(--card);color:var(--fg);transition:background .15s,color .15s}
+.board li.dk a{background:var(--fg);color:var(--bg)}
+.board a:hover,.board a:focus-visible{background:var(--primary);color:#fff;outline:none}
+.board .num{position:absolute;top:.45rem;left:.55rem;font:500 .68rem 'Space Grotesk';letter-spacing:.08em;opacity:.7}
+.board .sq-s{position:absolute;top:.45rem;right:.55rem;font:600 .6rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.1em;opacity:.75}
+.board .t{font:600 clamp(.8rem,2.6vw,1.02rem)/1.18 'Playfair Display';display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word}
+.board .ri{font-size:.72rem;line-height:1.3;opacity:.85;margin-top:.3rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.board mark{background:color-mix(in srgb,var(--primary) 45%,transparent)}
+@media (max-width:420px){.board .ri{display:none}}
 
 /* Recipe */
 .recipe{border-top:1px solid var(--border);padding:2.4rem 0 1.4rem;display:grid;gap:1.6rem}
@@ -116,7 +117,7 @@ main{max-width:72rem;margin:0 auto;padding:0 max(1rem,env(safe-area-inset-right,
 .photos{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
 .photos a{display:block;border:1px solid var(--fg);background:#fff;line-height:0}
 .photos img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover}
-.photos a:focus-visible,.tab:focus-visible,.toc a:focus-visible,.pill:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.photos a:focus-visible,.tab:focus-visible,.pill:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
 .top{display:inline-block;margin-top:.9rem;font:500 .7rem 'Space Grotesk';text-transform:uppercase;letter-spacing:.14em;color:var(--muted-fg)}
 .empty{padding:3rem 0;text-align:center;color:var(--muted-fg)}
 [hidden]{display:none!important}
@@ -221,7 +222,7 @@ function render(){
     document.getElementById(s.id==='salado'?'nS':'nD').textContent=rs.length+' recetas';
     html+=`<section class="sec" data-sec="${s.id}" id="${s.id}" aria-labelledby="h-${s.id}">
       <div class="section-head"><h2 id="h-${s.id}">${s.name}</h2><span class="n">${rs.length} recetas</span></div>
-      <ol class="toc">${rs.map(r=>`<li data-r="${r.id}"><a href="#${r.id}"><span class="num">${String(r.n).padStart(2,'0')}</span><span class="t">${esc(r.titulo)}</span></a></li>`).join('')}</ol>
+      <ol class="board">${rs.map(r=>`<li data-r="${r.id}"><a href="#${r.id}"><span class="num">${String(r.n).padStart(2,'0')}</span><span class="t">${esc(r.titulo)}</span></a></li>`).join('')}</ol>
       ${rs.map(r=>`<article class="recipe" id="${r.id}" data-r="${r.id}">
         <header><div class="num">Receta ${r.n} · ${s.name}</div><h3>${esc(r.titulo)}</h3><div class="rtags">${r.tags.filter(t=>TAGL[t]).map(t=>`<button type="button" class="chip" data-tag="${t}" aria-pressed="false">${TAGL[t]}</button>`).join('')}</div></header>
         <div class="body">${bodyHTML(r)}</div>
@@ -263,11 +264,12 @@ function filter(){
   const res=document.getElementById('resultados');
   res.hidden=!searching||!hits.length;
   if(searching&&hits.length){
-    res.innerHTML=`<h2>${hits.length} receta${hits.length>1?'s':''} encontrada${hits.length>1?'s':''}</h2>${selTags.has('sintrigo')?'<p class="tagnote">Recetas que no llevan harina de trigo. Para celíacos, usá ingredientes certificados sin TACC (polvo de hornear, chocolate, etc.).</p>':''}<ol>${hits.map(r=>{
+    res.innerHTML=`<h2>${hits.length} receta${hits.length>1?'s':''} encontrada${hits.length>1?'s':''}</h2>${selTags.has('sintrigo')?'<p class="tagnote">Recetas que no llevan harina de trigo. Para celíacos, usá ingredientes certificados sin TACC (polvo de hornear, chocolate, etc.).</p>':''}<ol class="board">${hits.map(r=>{
       const lines=qi.length?r.bloques.filter(b=>b.v&&b.t!=='h'&&qi.some(t=>!has(r.name,t)&&has(norm(b.v),t))).slice(0,3):[];
-      return `<li><a href="#${r.id}"><div class="rs">${r.seccion==='salado'?'Salado':'Dulce'}</div><div class="rt">${hl(r.titulo,qv)}</div>${lines.map(b=>`<div class="ri">${hl(b.v,qv)}</div>`).join('')}</a></li>`;}).join('')}</ol>`;
+      return `<li><a href="#${r.id}"><span class="num">${String(r.n).padStart(2,'0')}</span><span class="sq-s">${r.seccion==='salado'?'Salado':'Dulce'}</span><span class="t">${hl(r.titulo,qv)}</span>${lines.slice(0,1).map(b=>`<span class="ri">${hl(b.v,qv)}</span>`).join('')}</a></li>`;}).join('')}</ol>`;
   }
   document.getElementById('empty').hidden=hits.length>0;
+  paintBoards();
   syncTags(hits); if(typeof padNav==="function") padNav();
   document.getElementById('count').innerHTML=searching?`${hits.length} de ${RECETAS.length} recetas<button class="clear" type="button" id="clear">Borrar búsqueda</button>`:'';
 }
@@ -277,6 +279,10 @@ function goTo(el){const y=el.getBoundingClientRect().top+window.scrollY-navEl.of
 const navRO=new ResizeObserver(padNav); navRO.observe(navEl);
 render(); filter(); padNav();
 if(location.hash){const t=document.getElementById(location.hash.slice(1)); if(t) t.scrollIntoView();}
+// Colorea como tablero de ajedrez solo los cuadrados visibles (columnas impares → alternar alcanza).
+function paintBoards(){
+  document.querySelectorAll('.board').forEach(b=>{let i=0; b.querySelectorAll('li').forEach(li=>{ if(li.hidden) return; li.classList.toggle('dk',i%2===1); i++; });});
+}
 function syncTags(hits){
   const base=RECETAS.filter(r=>sec==='todo'||r.seccion===sec);
   const groups=[...new Set(TAGS.map(t=>t.g))];
