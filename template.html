@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recetario Mirtinki</title>
+<meta name="claude:search" content="Recetario familiar digitalizado con unas 150 recetas saladas y dulces, cada una con la foto de la página original del cuaderno. Se navega como un tablero de cuadrados tipo ajedrez, con buscador por nombre o ingrediente y etiquetas por origen, ocasión, tipo de plato y dieta. Fondo turquesa y letra grande. Libro de cocina, recetas caseras.">
 <meta name="description" content="Digitalización del recetario de Mirta: recetas saladas y dulces, con la foto de cada página original.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -177,7 +178,7 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const TAGS = [
   {g:'Origen',k:'armenia',l:'Armenia'},{g:'Origen',k:'internacional',l:'Otras cocinas'},{g:'Origen',k:'instagram',l:'De Instagram'},
   {g:'Ocasión',k:'navidad',l:'Navidad y Fin de Año'},{g:'Ocasión',k:'pascua',l:'Pascua'},{g:'Ocasión',k:'te',l:'Para el té'},
-  {g:'Tipo',k:'principal',l:'Platos principales'},{g:'Tipo',k:'picar',l:'Para picar'},{g:'Tipo',k:'ensaladas',l:'Ensaladas y salsas'},{g:'Tipo',k:'panes',l:'Panes y masas'},{g:'Tipo',k:'budines',l:'Budines'},{g:'Tipo',k:'tortas',l:'Tortas y tartas'},{g:'Tipo',k:'masitas',l:'Masitas y galletitas'},{g:'Tipo',k:'postres',l:'Postres y cremas'},
+  {g:'Tipo',k:'principal',l:'Platos principales'},{g:'Tipo',k:'picar',l:'Para picar'},{g:'Tipo',k:'ensaladas',l:'Ensaladas y salsas'},{g:'Tipo',k:'panes',l:'Panes y masas'},{g:'Tipo',k:'budines',l:'Budines'},{g:'Tipo',k:'tortas',l:'Tortas y tartas'},{g:'Tipo',k:'masitas',l:'Masitas y galletitas'},{g:'Tipo',k:'postres',l:'Postres y cremas'},{g:'Tipo',k:'bebidas',l:'Bebidas'},
   {g:'Dieta',k:'veg',l:'Vegetariano'},{g:'Dieta',k:'sintrigo',l:'Sin harina de trigo'}
 ];
 const TAGL = Object.fromEntries(TAGS.map(t=>[t.k,t.l]));

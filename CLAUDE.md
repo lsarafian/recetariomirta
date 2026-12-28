@@ -29,4 +29,4 @@ https://claude.ai/artifact/CfCDSdcG96XjQ5YxoWtkCF (compartido con cualquiera que
    y publicarla con `url` del artifact, incluyendo en `files` las capturas nuevas `img/ig/...`.
 
 Etiquetas válidas: armenia, internacional, instagram, navidad, pascua, te, principal, picar,
-ensaladas, panes, budines, tortas, masitas, postres, veg, sintrigo.
+ensaladas, panes, budines, tortas, masitas, postres, bebidas, veg, sintrigo.
